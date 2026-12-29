@@ -8,4 +8,4 @@ cd "$(dirname "$0")/.."
 docker compose down -v --remove-orphans   # -v deletes the database + Gitea data volumes
 docker compose up -d --wait db gitea       # --wait = block until healthchecks pass
 docker compose up gitea-init               # create the admin user (runs once, exits)
-echo "Gitea is fresh at ${GITEA_URL:-$(grep -E '^GITEA_URL=' .env | cut -d= -f2-)}"
+echo "Gitea is fresh at ${GITEA_URL:-$(grep -E '^GITEA_URL=' .env | cut -d= -f2- | tr -d '\r')}"

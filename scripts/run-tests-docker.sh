@@ -29,5 +29,5 @@ set -e
 rm -rf reports/latest && cp -r "reports/$RUN_ID" reports/latest
 echo
 echo "Reports:  reports/$RUN_ID/results.html   (also copied to reports/latest/)"
-echo "Gitea keeps running at the GITEA_URL in .env. Stop it with: docker compose down"
+echo "Gitea keeps running at ${GITEA_URL:-$(grep -E '^GITEA_URL=' .env | cut -d= -f2- | tr -d '\r')}. Stop it with: docker compose down"
 exit $status

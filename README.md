@@ -106,7 +106,7 @@ source scripts/secrets.sh
 export GITEA_BIND=$(tailscale ip -4)          # publish on the tailnet interface only
 export GITEA_URL=http://$(hostname):3000      # MagicDNS name; the tailnet IP works too
 ./scripts/reset-app.sh
-./scripts/show-creds.sh                       # prints GITEA_URL and GITEA_ADMIN_PASSWORD
+./scripts/show-creds.sh                       # prints the two test-machine lines (PowerShell and bash)
 ```
 `GITEA_URL` must be **identical** on both machines: Gitea redirects to it after sign-in.
 

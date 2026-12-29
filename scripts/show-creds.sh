@@ -6,9 +6,13 @@
 #   ./scripts/show-creds.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
-# Non-secret names/ports from .env unless the shell overrides them.
-set -a; source <(grep -E '^[A-Z_]+=' .env); set +a
-: "${GITEA_ADMIN_PASSWORD:?not set in this shell. Run: source scripts/secrets.sh}"
+# Non-secret names/ports from .env, only where this shell has not set them (exported values win).
+while IFS='=' read -r key value; do
+  [[ -n "${!key:-}" ]] || export "$key=$value"
+done < <(grep -E '^[A-Z_]+=' .env | tr -d '\r')
+for secret in GITEA_ADMIN_PASSWORD POSTGRES_PASSWORD GITEA_SECRET_KEY; do
+  [[ -n "${!secret:-}" ]] || { echo "$secret is not set in this shell. Run: source scripts/secrets.sh" >&2; exit 1; }
+done
 
 cat <<CREDS
 ── Gitea (the app) ───────────────────────────────────────────────
@@ -24,8 +28,13 @@ cat <<CREDS
 ── Gitea's internal signing key (not a login) ────────────────────
   GITEA_SECRET_KEY  ${GITEA_SECRET_KEY}
 
-── Same values for another terminal or machine: paste these ─────
+── Another terminal on this host: paste these ────────────────────
+export GITEA_URL=${GITEA_URL} GITEA_BIND=${GITEA_BIND}
 export POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
 export GITEA_SECRET_KEY=${GITEA_SECRET_KEY}
 export GITEA_ADMIN_PASSWORD=${GITEA_ADMIN_PASSWORD}
+
+── Test machine (only these two are needed) ──────────────────────
+  PowerShell:  \$env:GITEA_URL = "${GITEA_URL}"; \$env:GITEA_ADMIN_PASSWORD = "${GITEA_ADMIN_PASSWORD}"
+  bash/zsh:    export GITEA_URL=${GITEA_URL} GITEA_ADMIN_PASSWORD=${GITEA_ADMIN_PASSWORD}
 CREDS
