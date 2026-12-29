@@ -1,0 +1,36 @@
+{
+  // Terminal > Run Task... (the first is also "Run Test Task"). Same commands as launch.json, without a debugger.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Tests: all, visible Chrome",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["test", "tests/GiteaTests", "--settings", "tests/GiteaTests/ide.runsettings",
+               "--results-directory", "${workspaceFolder}/reports/latest", "--logger", "html;LogFileName=results.html",
+               "--logger", "console;verbosity=normal"],
+      "options": { "cwd": "${workspaceFolder}", "env": { "ARTIFACTS_DIR": "${workspaceFolder}/reports/latest/artifacts" } },
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Tests: all, headless (4 in parallel)",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["test", "tests/GiteaTests", "--settings", "tests/GiteaTests/.runsettings",
+               "--results-directory", "${workspaceFolder}/reports/latest", "--logger", "html;LogFileName=results.html",
+               "--logger", "console;verbosity=normal", "--", "Playwright.LaunchOptions.Channel=chrome"],
+      "options": { "cwd": "${workspaceFolder}", "env": { "ARTIFACTS_DIR": "${workspaceFolder}/reports/latest/artifacts" } },
+      "group": "test",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "tests/GiteaTests"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

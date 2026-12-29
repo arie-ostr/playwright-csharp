@@ -1,0 +1,49 @@
+{
+  // Run and Debug panel (F5). Each entry runs the suite with "dotnet test"; Gitea's address and the admin
+  // password come from GITEA_URL / GITEA_ADMIN_PASSWORD in your environment (see README).
+  // Report: reports/latest/results.html. Traces of failed UI tests: reports/latest/artifacts/.
+  // To stop on breakpoints inside a test, use the Testing panel: right-click a test > Debug Test.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Tests: all, visible Chrome",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "dotnet",
+      "args": ["test", "tests/GiteaTests", "--settings", "tests/GiteaTests/ide.runsettings",
+               "--results-directory", "${workspaceFolder}/reports/latest", "--logger", "html;LogFileName=results.html",
+               "--logger", "console;verbosity=normal"],
+      "cwd": "${workspaceFolder}",
+      "env": { "ARTIFACTS_DIR": "${workspaceFolder}/reports/latest/artifacts" },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Tests: all, headless (4 in parallel)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "dotnet",
+      "args": ["test", "tests/GiteaTests", "--settings", "tests/GiteaTests/.runsettings",
+               "--results-directory", "${workspaceFolder}/reports/latest", "--logger", "html;LogFileName=results.html",
+               "--logger", "console;verbosity=normal", "--", "Playwright.LaunchOptions.Channel=chrome"],
+      "cwd": "${workspaceFolder}",
+      "env": { "ARTIFACTS_DIR": "${workspaceFolder}/reports/latest/artifacts" },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Tests: class in the open file, visible Chrome",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "dotnet",
+      "args": ["test", "tests/GiteaTests", "--settings", "tests/GiteaTests/ide.runsettings",
+               "--filter", "FullyQualifiedName~${fileBasenameNoExtension}",
+               "--results-directory", "${workspaceFolder}/reports/latest", "--logger", "html;LogFileName=results.html",
+               "--logger", "console;verbosity=normal"],
+      "cwd": "${workspaceFolder}",
+      "env": { "ARTIFACTS_DIR": "${workspaceFolder}/reports/latest/artifacts" },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

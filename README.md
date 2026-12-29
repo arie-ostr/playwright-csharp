@@ -54,6 +54,10 @@ Gitea must already be running (see [Quick start](#quick-start) on the Gitea host
 3. **Run All**, or the run arrow next to a single test. Chrome opens visibly and runs one test at a time,
    slowed down slightly so you can follow it.
 4. Click a test name to open its code. A failed test shows the error inline.
+5. Alternatively, open **Run and Debug** (or press F5) and pick a configuration: *all, visible Chrome*;
+   *all, headless*; or *class in the open file*. **Terminal > Run Task** offers the same without a debugger.
+   Each run writes `reports/latest/results.html`. To stop on a breakpoint inside a test, right-click it in
+   the Testing panel and choose **Debug Test**.
 
 **Headless instead of visible:** **File > Preferences > Settings**, search for *run settings path*,
 and change **Dotnet › Unit Tests: Run Settings Path** from `tests/GiteaTests/ide.runsettings` to
@@ -205,6 +209,7 @@ are required.
 ```
 ├── docker-compose.yml        Postgres, Gitea, admin bootstrap, test runner
 ├── .env                      non-secret configuration
+├── .vscode/                  VS Code: run/debug configurations, tasks, test settings, recommended extension
 ├── global.json               .NET SDK pin
 ├── GiteaPlaywright.slnx
 ├── scripts/                  secrets, reset, run (local/docker/Windows), credentials, Playwright CLI, traces
