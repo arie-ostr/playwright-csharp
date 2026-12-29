@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RunSettingsFilePath>$(MSBuildProjectDirectory)/.runsettings</RunSettingsFilePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Exact pins; see docs/DECISIONS.md. -->
+    <PackageReference Include="Microsoft.Playwright.NUnit" Version="1.66.1" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <!-- NUnit 4: Microsoft.Playwright.NUnit targets the NUnit 3/4 API. -->
+    <PackageReference Include="NUnit" Version="4.6.1" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
+    <PackageReference Include="NUnit.Analyzers" Version="4.16.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+    <!-- JUnit XML output for CI. -->
+    <PackageReference Include="JunitXml.TestLogger" Version="8.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="NUnit.Framework" />
+  </ItemGroup>
+
+</Project>

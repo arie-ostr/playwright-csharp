@@ -1,0 +1,190 @@
+# Gitea end-to-end test suite: C# · Playwright · NUnit
+
+API and browser tests for a self-hosted [Gitea](https://about.gitea.com) instance backed by
+Postgres, written in C# with Microsoft Playwright and organised with the Page Object Model.
+The application, its database and the test runner all run in Docker Compose. The same suite also
+runs from a local browser or from a remote machine.
+
+```
+ ┌────────────────────────────── Docker Compose ───────────────────────────────┐
+ │  ┌───────────┐  SQL   ┌────────────┐  HTTP (UI + REST API)  ┌──────────────┐ │
+ │  │ Postgres  │◄───────│   Gitea    │◄───────────────────────│ Test runner  │ │
+ │  │ 17.12     │        │  28.5.0    │                        │ .NET 10 +    │ │
+ │  │ db: gitea │        │ (SUT)      │                        │ Playwright   │ │
+ │  └───────────┘        └────────────┘                        └──────────────┘ │
+ └──────────────────────────────────────────────────────────────────────────────┘
+```
+
+| | |
+|---|---|
+| Language / runtime | C# · .NET 10 (LTS) |
+| Browser automation | Microsoft.Playwright 1.66.1 |
+| Test framework | NUnit 4 (`Microsoft.Playwright.NUnit`) |
+| System under test | Gitea 28.5.0 on Postgres 17.12 |
+| Orchestration | Docker Compose |
+| CI | GitHub Actions |
+
+## Prerequisites
+
+- Docker with Compose v2
+- .NET 10 SDK and Google Chrome (only for running tests outside Docker)
+
+## Quick start
+
+```bash
+source scripts/secrets.sh            # generate credentials into this shell (printed, never written to disk)
+./scripts/reset-app.sh               # start Postgres + Gitea from an empty state (admin account only)
+./scripts/run-tests-docker.sh        # full suite in containers, exactly as CI runs it
+```
+
+Reports: `reports/latest/results.html`. Gitea: http://localhost:3000.
+
+## Running the tests
+
+| Goal | Command |
+|---|---|
+| Everything in Docker (CI-equivalent) | `./scripts/run-tests-docker.sh` |
+| Locally in installed Chrome | `./scripts/run-tests-local.sh` |
+| Watch the browser | `./scripts/run-tests-local.sh --headed` |
+| One category | `./scripts/run-tests-local.sh --filter Category=API` (or `UI`) |
+| Serial execution | `TEST_WORKERS=1 ./scripts/run-tests-local.sh` |
+| Plain `dotnet test` | `dotnet test tests/GiteaTests -- Playwright.LaunchOptions.Channel=chrome` |
+| Open a failure trace | `./scripts/show-trace.sh reports/latest/artifacts/<test>.trace.zip` |
+| Record locators | `./scripts/playwright.sh codegen --target csharp-nunit http://localhost:3000` |
+| Reset the application | `./scripts/reset-app.sh` |
+
+**IDE:** open the folder in VS Code (the C# Dev Kit is recommended in `.vscode/`) and use the
+Testing panel, or open `GiteaPlaywright.slnx` in Visual Studio 2026. IDE runs use
+`tests/GiteaTests/ide.runsettings`: installed Chrome, visible, one worker, slow motion. Start the IDE from a
+shell where the credentials are exported.
+
+## Credentials
+
+Credentials are generated per environment and held **only in shell environment variables**. They
+are never written to a file or committed.
+
+```bash
+source scripts/secrets.sh     # generate (or keep already-exported) values, and print them
+./scripts/show-creds.sh       # print at any time: Gitea admin, Postgres user/password, connection URI,
+                              # psql command, and export lines for another terminal or machine
+```
+
+| Variable | Purpose |
+|---|---|
+| `POSTGRES_PASSWORD` | Postgres account used by Gitea (`gitea`), reachable on `127.0.0.1:5432` |
+| `GITEA_ADMIN_PASSWORD` | Gitea admin (`qa-admin`) used by the tests for API calls |
+| `GITEA_SECRET_KEY` | Gitea's signing key |
+
+A database is created with the credentials current at the time. After generating new ones, run
+`./scripts/reset-app.sh`. CI generates throw-away values per run and masks them in logs.
+
+## Configuration
+
+Non-secret settings live in the committed `.env`. Exported shell variables take precedence.
+
+| Setting | Default | Purpose |
+|---|---|---|
+| `GITEA_PORT` | `3000` | Gitea port (host and container) |
+| `GITEA_BIND` | `127.0.0.1` | Interface Gitea is published on |
+| `GITEA_URL` | `http://localhost:3000` | Base URL for browsers and tests; also Gitea's `ROOT_URL` |
+| `POSTGRES_PORT` / `POSTGRES_BIND` | `5432` / `127.0.0.1` | Postgres access for local DB clients |
+| `POSTGRES_USER`, `GITEA_ADMIN_USER`, `GITEA_ADMIN_EMAIL` | `gitea`, `qa-admin`, … | Account names |
+| `TEST_WORKERS` | `4` | Parallel workers (shell only) |
+| `HEADED` | unset | `1` shows the browser (shell only) |
+| `ARTIFACTS_DIR` | run's `artifacts/` | Where failure traces are written (set by the scripts) |
+
+## Running from another machine
+
+Gitea stays on the host. Another machine on the same [Tailscale](https://tailscale.com) network
+runs only the tests.
+
+**Gitea host:**
+```bash
+source scripts/secrets.sh
+export GITEA_BIND=$(tailscale ip -4)          # publish on the tailnet interface only
+export GITEA_URL=http://$(hostname):3000      # MagicDNS name
+./scripts/reset-app.sh
+./scripts/show-creds.sh                       # copy GITEA_URL and GITEA_ADMIN_PASSWORD
+```
+
+**Test machine** (.NET 10 SDK, Chrome, Git):
+```bash
+git clone <user>@<gitea-host>:<path>/playwright-csharp   # SSH over Tailscale; no hosted remote required
+cd playwright-csharp
+```
+Close the IDE completely, export the two values in a terminal, and start the IDE from that terminal:
+```powershell
+$env:GITEA_URL = "http://<gitea-host>:3000"; $env:GITEA_ADMIN_PASSWORD = "<value>"; code .
+```
+```bash
+export GITEA_URL=http://<gitea-host>:3000 GITEA_ADMIN_PASSWORD='<value>'; code .
+```
+Concurrent runs against the same Gitea are safe (see [Test design](#test-design)).
+
+## Test suite
+
+| Area | API tests (`Tests/ApiTests`) | UI tests (`Tests/UiTests`) |
+|---|---|---|
+| Server | version endpoint · 401 on bad credentials | |
+| Users | admin creates user · deleted user returns 404 | sign in · bad password error · sign out |
+| Repositories | public/private round-trip · private repo hidden from anonymous users | create a private repository via the form, verified through the API |
+| Issues | open → closed lifecycle | issue created via the API is closed in the UI, verified through the API |
+
+8 API tests and 5 UI tests. A full run takes about 15–25 s with 4 workers.
+
+## Test design
+
+- **Page Object Model.** One class per screen in `Pages/`, plus a shared `NavBar` component. Page
+  objects expose locators and actions and never assert. Navigating actions return the destination page.
+- **API client.** `Clients/GiteaApiClient` is a typed wrapper over Playwright's `IAPIRequestContext`.
+  UI tests arrange data through it and verify persisted state with it.
+- **Test data.** Every test creates its own users (`t-` prefix), repositories and issues, and deletes
+  them afterwards. A run-level sweep removes stale `t-` users older than 30 minutes. The only seeded
+  account is the admin.
+- **Parallelism.** Fixture-level, 4 workers, a fresh fixture instance per test, an isolated browser context per test.
+- **Locators and waits.** Role and label locators first, with no XPath. No sleeps or fixed timeouts:
+  auto-waiting plus web-first assertions (`Expect`). Details: [docs/SELECTORS-AND-WAITS.md](docs/SELECTORS-AND-WAITS.md).
+- **Diagnostics.** Every UI test records a Playwright trace, kept only on failure.
+
+## Reports
+
+Each run writes `reports/<timestamp>-<docker|local-chrome>/` (`results.html`, `results.trx`,
+`junit.xml`, `artifacts/*.trace.zip` for failures) and copies it to `reports/latest/`. Sample runs are
+committed under `reports/samples/`.
+
+## CI
+
+`.github/workflows/ci.yml` runs a secret scan (gitleaks) and the Docker Compose suite on pushes to
+`main` and on pull requests, uploads the reports, and publishes JUnit results. No repository secrets
+are required.
+
+## Project structure
+
+```
+├── docker-compose.yml        Postgres, Gitea, admin bootstrap, test runner
+├── .env                      non-secret configuration
+├── global.json               .NET SDK pin
+├── GiteaPlaywright.slnx
+├── scripts/                  secrets, reset, run (local/docker), credentials, Playwright CLI, traces
+├── tests/
+│   ├── Dockerfile            test runner image (mcr.microsoft.com/playwright/dotnet)
+│   └── GiteaTests/
+│       ├── Tests/            ApiTests/, UiTests/
+│       ├── Pages/            page objects + Components/
+│       ├── Clients/          Gitea API client and contracts
+│       ├── Infrastructure/   test base classes (lifecycle, tracing, cleanup)
+│       ├── Support/          test data
+│       ├── Config/           settings resolution
+│       ├── GlobalSetup.cs    run-level stale-data sweep
+│       ├── .runsettings      CLI/CI defaults
+│       └── ide.runsettings   IDE defaults
+├── reports/
+└── docs/
+```
+
+## Documentation
+
+- [docs/DECISIONS.md](docs/DECISIONS.md): architecture and tooling decisions, with trade-offs
+- [docs/SELECTORS-AND-WAITS.md](docs/SELECTORS-AND-WAITS.md): locator strategy and synchronisation rules
+- [docs/GITEA.md](docs/GITEA.md): the system under test, its configuration and its quirks
+- [docs/TEST-FRAMEWORKS.md](docs/TEST-FRAMEWORKS.md): framework selection

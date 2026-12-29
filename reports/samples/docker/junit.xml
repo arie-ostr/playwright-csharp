@@ -1,0 +1,29 @@
+<testsuites>
+  <testsuite name="GiteaTests.dll" tests="13" skipped="0" failures="0" errors="0" time="36.660169" timestamp="2026-12-29T14:15:21" hostname="68708b879f26" id="0" package="GiteaTests.dll">
+    <properties />
+    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" time="0.7039630" />
+    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" time="0.3491200" />
+    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" time="1.6766620" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private_repository_is_hidden_from_anonymous_users" time="2.1313880" />
+    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" time="1.4255440" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Public repository round-trips through the API" time="1.9327720" />
+    <testcase classname="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" time="4.2648460" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" time="1.6923130" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="User_can_sign_out" time="4.2946890" />
+    <testcase classname="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" time="5.2517990" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" time="2.7282310" />
+    <testcase classname="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" time="9.0919170" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" time="1.1169250" />
+    <system-out>
+Test Framework Informational Messages:
+NUnit Adapter 6.4.0.0: Test execution started
+Running all tests in /src/GiteaTests/bin/Release/net10.0/GiteaTests.dll
+   NUnit3TestExecutor discovered 13 of 13 NUnit test cases using Current Discovery mode, Non-Explicit run
+[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[sweep before run] removed 0 stale test user(s)
+[cleanup] could not delete t-user-60d632ef: http://localhost:3000/api/v1/admin/users/t-user-60d632ef?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-60d632ef]","url":"http://localhost:3000/api/swagger"}
+[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[sweep after run] removed 0 stale test user(s)
+</system-out>
+  </testsuite>
+</testsuites>

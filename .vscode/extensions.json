@@ -1,0 +1,8 @@
+{
+  // VS Code suggests these when you open the folder. C# Dev Kit adds the
+  // Testing panel (beaker icon) that discovers, runs and debugs the NUnit tests.
+  "recommendations": [
+    "ms-dotnettools.csdevkit",
+    "ms-azuretools.vscode-containers"
+  ]
+}

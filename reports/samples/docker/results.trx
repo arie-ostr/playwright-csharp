@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c99b6892-e23e-4073-abf6-073a5c3577ca" name="@68708b879f26 2026-12-29 14:15:25" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-29T14:15:25.4532723+00:00" queuing="2026-12-29T14:15:25.4532724+00:00" start="2026-12-29T14:15:21.7746523+00:00" finish="2026-12-29T14:15:35.9318596+00:00" />
+  <TestSettings name="default" id="81ec9818-4880-41c8-9caa-b5204ac2777a">
+    <Deployment runDeploymentRoot="_68708b879f26_2026-12-29_14_15_25" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e7f9d954-4256-4394-a0de-3994ed6ed6ea" testId="a5982c0b-6a49-0481-3f53-c465d74760eb" testName="User_creates_a_private_repository_through_the_form" computerName="68708b879f26" duration="00:00:05.2517990" startTime="2026-12-29T14:15:28.0948765+00:00" endTime="2026-12-29T14:15:33.3466752+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7f9d954-4256-4394-a0de-3994ed6ed6ea" />
+    <UnitTestResult executionId="91984bb4-84e6-442e-beac-4a4f47ad3585" testId="7d228632-1fb3-034c-a8a8-a5e683475f85" testName="Public repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.9327720" startTime="2026-12-29T14:15:25.9565975+00:00" endTime="2026-12-29T14:15:27.8893690+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91984bb4-84e6-442e-beac-4a4f47ad3585" />
+    <UnitTestResult executionId="c59a06e0-8f6d-493b-a1c7-1a04670162bf" testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" testName="User_can_sign_out" computerName="68708b879f26" duration="00:00:04.2946890" startTime="2026-12-29T14:15:26.9339445+00:00" endTime="2026-12-29T14:15:31.2286333+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c59a06e0-8f6d-493b-a1c7-1a04670162bf" />
+    <UnitTestResult executionId="56fc38a0-e013-4be9-b138-60790c786dea" testId="985383d2-04b6-8689-0c16-f54522754221" testName="Deleted_user_is_gone" computerName="68708b879f26" duration="00:00:01.4255440" startTime="2026-12-29T14:15:25.5037893+00:00" endTime="2026-12-29T14:15:26.9293330+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="56fc38a0-e013-4be9-b138-60790c786dea" />
+    <UnitTestResult executionId="2af0d28d-dae6-493c-b133-b9840f95b435" testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" testName="Private repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.6923130" startTime="2026-12-29T14:15:27.8916875+00:00" endTime="2026-12-29T14:15:29.5840008+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2af0d28d-dae6-493c-b133-b9840f95b435" />
+    <UnitTestResult executionId="7198b302-68b0-42ce-818d-c2f090f1f390" testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" testName="Private_repository_is_hidden_from_anonymous_users" computerName="68708b879f26" duration="00:00:02.1313880" startTime="2026-12-29T14:15:23.8249990+00:00" endTime="2026-12-29T14:15:25.9563862+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7198b302-68b0-42ce-818d-c2f090f1f390" />
+    <UnitTestResult executionId="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" testName="Valid_credentials_open_the_users_dashboard" computerName="68708b879f26" duration="00:00:02.7282310" startTime="2026-12-29T14:15:31.2314745+00:00" endTime="2026-12-29T14:15:33.9597057+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" />
+    <UnitTestResult executionId="177bd5b1-5422-462b-8991-6093992b19f5" testId="6c712cbe-774a-27ac-82ab-9203837b2a21" testName="Wrong_password_is_rejected_with_401" computerName="68708b879f26" duration="00:00:00.3491200" startTime="2026-12-29T14:15:24.5330565+00:00" endTime="2026-12-29T14:15:24.8821763+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="177bd5b1-5422-462b-8991-6093992b19f5" />
+    <UnitTestResult executionId="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" testName="Version_endpoint_reports_the_pinned_Gitea_version" computerName="68708b879f26" duration="00:00:00.7039630" startTime="2026-12-29T14:15:23.8246547+00:00" endTime="2026-12-29T14:15:24.5284291+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" />
+    <UnitTestResult executionId="595c124d-aaa3-4412-9ffa-4cc370061787" testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" testName="Admin_can_create_a_user_that_is_then_readable" computerName="68708b879f26" duration="00:00:01.6766620" startTime="2026-12-29T14:15:23.8249790+00:00" endTime="2026-12-29T14:15:25.5016397+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="595c124d-aaa3-4412-9ffa-4cc370061787" />
+    <UnitTestResult executionId="dca31efe-e33a-4695-bdab-79ec12d6f8b8" testId="272d2e18-da18-e7bf-41bc-62a73d76d003" testName="Issue_created_via_API_can_be_closed_in_the_UI" computerName="68708b879f26" duration="00:00:09.0919170" startTime="2026-12-29T14:15:24.8906540+00:00" endTime="2026-12-29T14:15:33.9825706+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dca31efe-e33a-4695-bdab-79ec12d6f8b8" />
+    <UnitTestResult executionId="67a97fa5-9da7-499a-8372-049369ed8947" testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" testName="Issue_lifecycle_open_then_closed" computerName="68708b879f26" duration="00:00:04.2648460" startTime="2026-12-29T14:15:23.8254991+00:00" endTime="2026-12-29T14:15:28.0903444+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67a97fa5-9da7-499a-8372-049369ed8947" />
+    <UnitTestResult executionId="5dea4a8b-4bd4-4799-a652-eceef229029d" testId="9f652b69-d540-0baa-e525-0cd5a6672009" testName="Wrong_password_shows_an_error_and_stays_on_login" computerName="68708b879f26" duration="00:00:01.1169250" startTime="2026-12-29T14:15:33.9617744+00:00" endTime="2026-12-29T14:15:35.0786990+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5dea4a8b-4bd4-4799-a652-eceef229029d" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Deleted_user_is_gone" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="985383d2-04b6-8689-0c16-f54522754221">
+      <Execution id="56fc38a0-e013-4be9-b138-60790c786dea" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" />
+    </UnitTest>
+    <UnitTest name="Issue_created_via_API_can_be_closed_in_the_UI" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="272d2e18-da18-e7bf-41bc-62a73d76d003">
+      <Execution id="dca31efe-e33a-4695-bdab-79ec12d6f8b8" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" />
+    </UnitTest>
+    <UnitTest name="Issue_lifecycle_open_then_closed" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc8bf360-fbbe-5dd3-c279-795ca19e746b">
+      <Execution id="67a97fa5-9da7-499a-8372-049369ed8947" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" />
+    </UnitTest>
+    <UnitTest name="Wrong_password_shows_an_error_and_stays_on_login" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="9f652b69-d540-0baa-e525-0cd5a6672009">
+      <Execution id="5dea4a8b-4bd4-4799-a652-eceef229029d" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" />
+    </UnitTest>
+    <UnitTest name="Wrong_password_is_rejected_with_401" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="6c712cbe-774a-27ac-82ab-9203837b2a21">
+      <Execution id="177bd5b1-5422-462b-8991-6093992b19f5" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" />
+    </UnitTest>
+    <UnitTest name="Private repository round-trips through the API" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3">
+      <Execution id="2af0d28d-dae6-493c-b133-b9840f95b435" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" />
+    </UnitTest>
+    <UnitTest name="Admin_can_create_a_user_that_is_then_readable" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc332b2d-abe7-2a45-dc85-d0fc80da71eb">
+      <Execution id="595c124d-aaa3-4412-9ffa-4cc370061787" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" />
+    </UnitTest>
+    <UnitTest name="Private_repository_is_hidden_from_anonymous_users" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a16fd4e2-c112-beac-8cdb-8781de3a7768">
+      <Execution id="7198b302-68b0-42ce-818d-c2f090f1f390" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private_repository_is_hidden_from_anonymous_users" />
+    </UnitTest>
+    <UnitTest name="User_creates_a_private_repository_through_the_form" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a5982c0b-6a49-0481-3f53-c465d74760eb">
+      <Execution id="e7f9d954-4256-4394-a0de-3994ed6ed6ea" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" />
+    </UnitTest>
+    <UnitTest name="User_can_sign_out" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="443b1be8-2839-bf7d-2f48-9bfb7447ed68">
+      <Execution id="c59a06e0-8f6d-493b-a1c7-1a04670162bf" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="User_can_sign_out" />
+    </UnitTest>
+    <UnitTest name="Valid_credentials_open_the_users_dashboard" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b">
+      <Execution id="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" />
+    </UnitTest>
+    <UnitTest name="Public repository round-trips through the API" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="7d228632-1fb3-034c-a8a8-a5e683475f85">
+      <Execution id="91984bb4-84e6-442e-beac-4a4f47ad3585" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Public repository round-trips through the API" />
+    </UnitTest>
+    <UnitTest name="Version_endpoint_reports_the_pinned_Gitea_version" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a8d92ebb-717e-69e2-2be2-daf5ab90aac6">
+      <Execution id="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a5982c0b-6a49-0481-3f53-c465d74760eb" executionId="e7f9d954-4256-4394-a0de-3994ed6ed6ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d228632-1fb3-034c-a8a8-a5e683475f85" executionId="91984bb4-84e6-442e-beac-4a4f47ad3585" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" executionId="c59a06e0-8f6d-493b-a1c7-1a04670162bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="985383d2-04b6-8689-0c16-f54522754221" executionId="56fc38a0-e013-4be9-b138-60790c786dea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" executionId="2af0d28d-dae6-493c-b133-b9840f95b435" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" executionId="7198b302-68b0-42ce-818d-c2f090f1f390" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" executionId="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c712cbe-774a-27ac-82ab-9203837b2a21" executionId="177bd5b1-5422-462b-8991-6093992b19f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" executionId="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" executionId="595c124d-aaa3-4412-9ffa-4cc370061787" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="272d2e18-da18-e7bf-41bc-62a73d76d003" executionId="dca31efe-e33a-4695-bdab-79ec12d6f8b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" executionId="67a97fa5-9da7-499a-8372-049369ed8947" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f652b69-d540-0baa-e525-0cd5a6672009" executionId="5dea4a8b-4bd4-4799-a652-eceef229029d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="13" executed="13" passed="13" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 6.4.0.0: Test execution started
+Running all tests in /src/GiteaTests/bin/Release/net10.0/GiteaTests.dll
+   NUnit3TestExecutor discovered 13 of 13 NUnit test cases using Current Discovery mode, Non-Explicit run
+[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[sweep before run] removed 0 stale test user(s)
+[cleanup] could not delete t-user-60d632ef: http://localhost:3000/api/v1/admin/users/t-user-60d632ef?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-60d632ef]","url":"http://localhost:3000/api/swagger"}
+[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[sweep after run] removed 0 stale test user(s)
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

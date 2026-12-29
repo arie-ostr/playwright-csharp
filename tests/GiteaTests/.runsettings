@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Default test-run settings, picked up automatically by "dotnet test"
+  (wired in GiteaTests.csproj). Any value can be overridden on the command line,
+  after a double dash, for example (shown without the dashes, which XML comments forbid):
+
+    dotnet test [double-dash] Playwright.LaunchOptions.Channel=chrome   use installed Google Chrome
+    dotnet test [double-dash] NUnit.NumberOfTestWorkers=1               one test at a time
+    HEADED=1 dotnet test                                                 watch the browser
+-->
+<RunSettings>
+  <NUnit>
+    <!-- Up to 4 test classes run at the same time (see Usings.cs). -->
+    <NumberOfTestWorkers>4</NumberOfTestWorkers>
+  </NUnit>
+
+  <Playwright>
+    <BrowserName>chromium</BrowserName>
+    <ExpectTimeout>5000</ExpectTimeout>   <!-- how long web-first assertions keep retrying (ms) -->
+    <LaunchOptions>
+      <Headless>true</Headless>
+    </LaunchOptions>
+  </Playwright>
+</RunSettings>

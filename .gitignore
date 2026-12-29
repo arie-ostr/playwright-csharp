@@ -1,0 +1,21 @@
+# --- Secrets never live in files here (they're shell env vars, see scripts/secrets.sh).
+#     .env IS committed and holds only non-secret settings. Local variants stay out: ---
+
+# --- .NET build output ---
+bin/
+obj/
+*.user
+.vs/
+.idea/
+
+# --- Raw test output (the curated copy lives in reports/) ---
+TestResults/
+test-output/
+
+.env.*
+
+# --- Test reports: each run writes reports/<timestamp>-<where>/ and reports/latest/.
+#     Those stay local. Curated example runs are committed in reports/samples/.
+reports/*
+!reports/README.md
+!reports/samples/

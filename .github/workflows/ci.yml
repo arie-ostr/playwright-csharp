@@ -1,0 +1,60 @@
+# Continuous Integration: on every push and pull request, GitHub starts a fresh
+# Linux machine and runs the exact same Docker Compose suite you run locally.
+#
+# Secrets: none to configure! Each run generates throw-away passwords in the shell
+# (scripts/secrets.sh) for a throw-away database, which is gone when the run ends.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: read
+  checks: write             # lets the JUnit report show up as a check with per-test results
+
+jobs:
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }      # scan the whole history, not just the last commit
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # One step on purpose: every "run:" is a new shell, and the secrets live only in the shell.
+      - name: Run API + UI tests in Docker Compose (throw-away secrets)
+        shell: bash
+        run: |
+          source scripts/secrets.sh
+          for v in POSTGRES_PASSWORD GITEA_SECRET_KEY GITEA_ADMIN_PASSWORD; do
+            echo "::add-mask::${!v}"          # GitHub replaces the value with *** in all logs
+          done
+          ./scripts/run-tests-docker.sh
+
+      - name: Upload reports (HTML, TRX, JUnit, traces of failures)
+        if: always()                  # especially when tests failed
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: reports/latest/
+
+      - name: Show per-test results on the run page
+        if: always() && github.event.pull_request.head.repo.fork != true   # fork PRs can't write checks
+        uses: mikepenz/action-junit-report@v5
+        with:
+          report_paths: reports/latest/junit.xml
+
+      - name: Gitea logs (only if something failed)
+        if: failure()
+        # Compose needs the variables to parse the file. Dummy values are fine just for reading logs.
+        run: POSTGRES_PASSWORD=x GITEA_SECRET_KEY=x GITEA_ADMIN_PASSWORD=x docker compose logs gitea --tail 200

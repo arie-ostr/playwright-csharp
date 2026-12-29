@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Settings for running tests from an IDE (VS Code Testing panel / Visual Studio Test Explorer):
+  your installed Google Chrome, a VISIBLE window, one test at a time, so you can follow along.
+  .vscode/settings.json points VS Code here. In Visual Studio: Test > Configure Run Settings > Select Solution Wide runsettings File.
+  GITEA_URL comes from .env or the environment. GITEA_ADMIN_PASSWORD must be exported in the
+  shell you START the IDE from (fully quit the IDE first). See README, "Run the tests from another machine".
+-->
+<RunSettings>
+  <NUnit>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+  </NUnit>
+  <Playwright>
+    <BrowserName>chromium</BrowserName>
+    <ExpectTimeout>5000</ExpectTimeout>
+    <LaunchOptions>
+      <Channel>chrome</Channel>
+      <Headless>false</Headless>
+      <SlowMo>250</SlowMo>   <!-- pause 250 ms between actions so a human can see them -->
+    </LaunchOptions>
+  </Playwright>
+</RunSettings>
