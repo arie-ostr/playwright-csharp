@@ -29,6 +29,40 @@ runs from a local browser or from a remote machine.
 - **Gitea host** (Linux or macOS): Docker with Compose v2, Git
 - **Running tests outside Docker** (any OS, including Windows 11): .NET 10 SDK, Google Chrome, Git
 
+## Run the tests in VS Code
+
+Gitea must already be running (see [Quick start](#quick-start) on the Gitea host). Everything below is clicks.
+
+**One time per PC**
+1. Install VS Code, Google Chrome and the .NET 10 SDK (https://dotnet.microsoft.com/download/dotnet/10.0).
+2. Tell the tests where Gitea is and give them the admin password. On Windows: Start, type
+   *environment variables*, open **Edit environment variables for your account**, and add (**New...**):
+
+   | Variable | Value |
+   |---|---|
+   | `GITEA_URL` | the Gitea address, e.g. `http://<gitea-host>:3000` |
+   | `GITEA_ADMIN_PASSWORD` | from `./scripts/show-creds.sh` on the Gitea host |
+
+   On macOS/Linux, export both in your shell profile instead. They're stored in your user profile
+   on this PC, not in the repository.
+3. Quit VS Code completely so it picks them up.
+
+**Every time**
+1. **File > Open Folder** and pick the cloned `playwright-csharp` folder. Accept the prompt to install the
+   recommended extension (C# Dev Kit).
+2. Click the flask icon (**Testing**) in the left bar. The tests appear grouped by class.
+3. **Run All**, or the run arrow next to a single test. Chrome opens visibly and runs one test at a time,
+   slowed down slightly so you can follow it.
+4. Click a test name to open its code. A failed test shows the error inline.
+
+**Headless instead of visible:** **File > Preferences > Settings**, search for *run settings path*,
+and change **Dotnet › Unit Tests: Run Settings Path** from `tests/GiteaTests/ide.runsettings` to
+`tests/GiteaTests/.runsettings` (headless, 4 tests in parallel). Change it back to watch again.
+
+**Visual Studio 2026:** open `GiteaPlaywright.slnx`, then use **Test > Test Explorer > Run All**. It runs headless by
+default; for visible Chrome choose **Test > Configure Run Settings > Select Solution Wide runsettings File**
+and pick `tests/GiteaTests/ide.runsettings`.
+
 ## Quick start
 
 ```bash
@@ -55,10 +89,8 @@ Reports: `reports/latest/results.html`. Gitea: http://localhost:3000.
 | Record locators | `./scripts/playwright.sh codegen --target csharp-nunit http://localhost:3000` |
 | Reset the application | `./scripts/reset-app.sh` |
 
-**IDE:** open the folder in VS Code (the C# Dev Kit is recommended in `.vscode/`) and use the
-Testing panel, or open `GiteaPlaywright.slnx` in Visual Studio 2026. IDE runs use
-`tests/GiteaTests/ide.runsettings`: installed Chrome, visible, one worker, slow motion. Start the IDE from a
-shell where the credentials are exported.
+Command-line runs are headless unless `--headed` (or `-Headed` on Windows, or `HEADED=1`) is given.
+For IDE runs see [Run the tests in VS Code](#run-the-tests-in-vs-code).
 
 ## Credentials
 
