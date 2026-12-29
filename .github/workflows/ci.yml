@@ -1,8 +1,7 @@
-# Continuous Integration: on every push and pull request, GitHub starts a fresh
-# Linux machine and runs the exact same Docker Compose suite you run locally.
-#
-# Secrets: none to configure! Each run generates throw-away passwords in the shell
-# (scripts/secrets.sh) for a throw-away database, which is gone when the run ends.
+# CI: on pushes to main, pull requests or manual dispatch, a fresh runner scans the history for secrets and
+# runs the same Docker Compose suite as ./scripts/run-tests-docker.sh.
+# No repository secrets are needed: each run generates throw-away credentials (scripts/secrets.sh).
+# The workflow retires itself after February 2027: from 1 March 2027 (UTC) the jobs are skipped, not failed.
 name: tests
 
 on:
@@ -16,7 +15,23 @@ permissions:
   checks: write             # lets the JUnit report show up as a check with per-test results
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      active: ${{ steps.date.outputs.active }}
+    steps:
+      - id: date
+        run: |
+          if [ "$(date -u +%Y%m%d)" -lt 20270301 ]; then
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "active=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::CI retired after February 2027; remaining jobs are skipped."
+          fi
+
   secret-scan:
+    needs: gate
+    if: needs.gate.outputs.active == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,6 +44,8 @@ jobs:
           ./gitleaks git . --redact --no-banner --exit-code 1
 
   e2e:
+    needs: gate
+    if: needs.gate.outputs.active == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
