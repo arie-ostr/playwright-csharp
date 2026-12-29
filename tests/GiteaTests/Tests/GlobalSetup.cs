@@ -2,10 +2,11 @@ using GiteaTests.Clients;
 using GiteaTests.Config;
 using Microsoft.Playwright;
 
-namespace GiteaTests;
+namespace GiteaTests.Tests;
 
 /// <summary>
-/// Run-level hooks. Before and after the run, deletes stale test accounts (prefix <c>t-</c>,
+/// Run-level hooks for the end-to-end tests (namespace <c>GiteaTests.Tests</c>; unit tests are outside it
+/// and need no Gitea). Before and after the run, deletes stale test accounts (prefix <c>t-</c>,
 /// older than 30 minutes) left by interrupted runs, so every run starts from a known state.
 /// The age filter keeps a concurrent run against the same Gitea unaffected.
 /// Full reset: <c>./scripts/reset-app.sh</c>.

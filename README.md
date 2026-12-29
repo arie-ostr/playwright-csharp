@@ -26,8 +26,8 @@ runs from a local browser or from a remote machine.
 
 ## Prerequisites
 
-- Docker with Compose v2
-- .NET 10 SDK and Google Chrome (only for running tests outside Docker)
+- **Gitea host** (Linux or macOS): Docker with Compose v2, Git
+- **Running tests outside Docker** (any OS, including Windows 11): .NET 10 SDK, Google Chrome, Git
 
 ## Quick start
 
@@ -48,8 +48,10 @@ Reports: `reports/latest/results.html`. Gitea: http://localhost:3000.
 | Watch the browser | `./scripts/run-tests-local.sh --headed` |
 | One category | `./scripts/run-tests-local.sh --filter Category=API` (or `UI`) |
 | Serial execution | `TEST_WORKERS=1 ./scripts/run-tests-local.sh` |
+| Windows (PowerShell or cmd) | `scripts\run-tests.cmd` (options: `-Headed`, `-Workers 1`, `-Filter Category=UI`, `-Open`) |
+| Unit tests only (no Gitea needed) | `dotnet test tests/GiteaTests --filter Category=Unit` |
 | Plain `dotnet test` | `dotnet test tests/GiteaTests -- Playwright.LaunchOptions.Channel=chrome` |
-| Open a failure trace | `./scripts/show-trace.sh reports/latest/artifacts/<test>.trace.zip` |
+| Open a failure trace | `./scripts/show-trace.sh reports/latest/artifacts/<test>.trace.zip`, or drop the file on https://trace.playwright.dev (opens locally, any OS) |
 | Record locators | `./scripts/playwright.sh codegen --target csharp-nunit http://localhost:3000` |
 | Reset the application | `./scripts/reset-app.sh` |
 
@@ -98,27 +100,34 @@ Non-secret settings live in the committed `.env`. Exported shell variables take 
 Gitea stays on the host. Another machine on the same [Tailscale](https://tailscale.com) network
 runs only the tests.
 
-**Gitea host:**
+**1. Gitea host** (where Docker runs):
 ```bash
 source scripts/secrets.sh
 export GITEA_BIND=$(tailscale ip -4)          # publish on the tailnet interface only
-export GITEA_URL=http://$(hostname):3000      # MagicDNS name
+export GITEA_URL=http://$(hostname):3000      # MagicDNS name; the tailnet IP works too
 ./scripts/reset-app.sh
-./scripts/show-creds.sh                       # copy GITEA_URL and GITEA_ADMIN_PASSWORD
+./scripts/show-creds.sh                       # prints GITEA_URL and GITEA_ADMIN_PASSWORD
 ```
+`GITEA_URL` must be **identical** on both machines: Gitea redirects to it after sign-in.
 
-**Test machine** (.NET 10 SDK, Chrome, Git):
-```bash
-git clone <user>@<gitea-host>:<path>/playwright-csharp   # SSH over Tailscale; no hosted remote required
-cd playwright-csharp
-```
-Close the IDE completely, export the two values in a terminal, and start the IDE from that terminal:
+**2. Test machine, Windows 11** (.NET 10 SDK: `winget install Microsoft.DotNet.SDK.10`, Google Chrome, Git):
 ```powershell
-$env:GITEA_URL = "http://<gitea-host>:3000"; $env:GITEA_ADMIN_PASSWORD = "<value>"; code .
+cd C:\dev
+git clone <user>@<gitea-host>:<path>/playwright-csharp    # SSH over Tailscale; no hosted remote required
+cd playwright-csharp
+$env:GITEA_URL = "http://<gitea-host>:3000"
+$env:GITEA_ADMIN_PASSWORD = "<value from show-creds>"
+scripts\run-tests.cmd -Open                                # builds, runs, opens the HTML report
+code .                                                    # VS Code inherits the two variables
 ```
-```bash
-export GITEA_URL=http://<gitea-host>:3000 GITEA_ADMIN_PASSWORD='<value>'; code .
-```
+Variables set with `$env:` last for that PowerShell window only, and nothing is written to disk.
+Close all VS Code windows before `code .`, or an already-running instance keeps its old environment.
+Pasted values are tolerant of surrounding spaces, quotes and a trailing slash; an invalid URL fails
+with a message naming `GITEA_URL`.
+
+**Test machine, Linux or macOS:** the same, with
+`export GITEA_URL=http://<gitea-host>:3000 GITEA_ADMIN_PASSWORD='<value>'` and `./scripts/run-tests-local.sh`.
+
 Concurrent runs against the same Gitea are safe (see [Test design](#test-design)).
 
 ## Test suite
@@ -130,7 +139,8 @@ Concurrent runs against the same Gitea are safe (see [Test design](#test-design)
 | Repositories | public/private round-trip · private repo hidden from anonymous users | create a private repository via the form, verified through the API |
 | Issues | open → closed lifecycle | issue created via the API is closed in the UI, verified through the API |
 
-8 API tests and 5 UI tests. A full run takes about 15–25 s with 4 workers.
+8 API tests and 5 UI tests, plus unit tests for settings parsing (`UnitTests/`, 24 cases, no Gitea
+needed). A full run takes about 15–25 s with 4 workers.
 
 ## Test design
 
@@ -165,17 +175,17 @@ are required.
 ├── .env                      non-secret configuration
 ├── global.json               .NET SDK pin
 ├── GiteaPlaywright.slnx
-├── scripts/                  secrets, reset, run (local/docker), credentials, Playwright CLI, traces
+├── scripts/                  secrets, reset, run (local/docker/Windows), credentials, Playwright CLI, traces
 ├── tests/
 │   ├── Dockerfile            test runner image (mcr.microsoft.com/playwright/dotnet)
 │   └── GiteaTests/
-│       ├── Tests/            ApiTests/, UiTests/
+│       ├── Tests/            ApiTests/, UiTests/, GlobalSetup.cs (stale-data sweep for these)
+│       ├── UnitTests/        settings parsing, no Gitea needed
 │       ├── Pages/            page objects + Components/
 │       ├── Clients/          Gitea API client and contracts
 │       ├── Infrastructure/   test base classes (lifecycle, tracing, cleanup)
 │       ├── Support/          test data
 │       ├── Config/           settings resolution
-│       ├── GlobalSetup.cs    run-level stale-data sweep
 │       ├── .runsettings      CLI/CI defaults
 │       └── ide.runsettings   IDE defaults
 ├── reports/

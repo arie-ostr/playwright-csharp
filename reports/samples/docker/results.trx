@@ -1,107 +1,251 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TestRun id="c99b6892-e23e-4073-abf6-073a5c3577ca" name="@68708b879f26 2026-12-29 14:15:25" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
-  <Times creation="2026-12-29T14:15:25.4532723+00:00" queuing="2026-12-29T14:15:25.4532724+00:00" start="2026-12-29T14:15:21.7746523+00:00" finish="2026-12-29T14:15:35.9318596+00:00" />
-  <TestSettings name="default" id="81ec9818-4880-41c8-9caa-b5204ac2777a">
-    <Deployment runDeploymentRoot="_68708b879f26_2026-12-29_14_15_25" />
+<TestRun id="662f02a0-7edb-4e65-95c4-19eee87e3fec" name="@68708b879f26 2026-12-29 14:43:36" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-29T14:43:36.3603455+00:00" queuing="2026-12-29T14:43:36.3603456+00:00" start="2026-12-29T14:43:35.0482031+00:00" finish="2026-12-29T14:43:49.6595492+00:00" />
+  <TestSettings name="default" id="92061490-86fa-46ba-94be-0f9a5e61cc22">
+    <Deployment runDeploymentRoot="_68708b879f26_2026-12-29_14_43_36" />
   </TestSettings>
   <Results>
-    <UnitTestResult executionId="e7f9d954-4256-4394-a0de-3994ed6ed6ea" testId="a5982c0b-6a49-0481-3f53-c465d74760eb" testName="User_creates_a_private_repository_through_the_form" computerName="68708b879f26" duration="00:00:05.2517990" startTime="2026-12-29T14:15:28.0948765+00:00" endTime="2026-12-29T14:15:33.3466752+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7f9d954-4256-4394-a0de-3994ed6ed6ea" />
-    <UnitTestResult executionId="91984bb4-84e6-442e-beac-4a4f47ad3585" testId="7d228632-1fb3-034c-a8a8-a5e683475f85" testName="Public repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.9327720" startTime="2026-12-29T14:15:25.9565975+00:00" endTime="2026-12-29T14:15:27.8893690+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91984bb4-84e6-442e-beac-4a4f47ad3585" />
-    <UnitTestResult executionId="c59a06e0-8f6d-493b-a1c7-1a04670162bf" testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" testName="User_can_sign_out" computerName="68708b879f26" duration="00:00:04.2946890" startTime="2026-12-29T14:15:26.9339445+00:00" endTime="2026-12-29T14:15:31.2286333+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c59a06e0-8f6d-493b-a1c7-1a04670162bf" />
-    <UnitTestResult executionId="56fc38a0-e013-4be9-b138-60790c786dea" testId="985383d2-04b6-8689-0c16-f54522754221" testName="Deleted_user_is_gone" computerName="68708b879f26" duration="00:00:01.4255440" startTime="2026-12-29T14:15:25.5037893+00:00" endTime="2026-12-29T14:15:26.9293330+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="56fc38a0-e013-4be9-b138-60790c786dea" />
-    <UnitTestResult executionId="2af0d28d-dae6-493c-b133-b9840f95b435" testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" testName="Private repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.6923130" startTime="2026-12-29T14:15:27.8916875+00:00" endTime="2026-12-29T14:15:29.5840008+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2af0d28d-dae6-493c-b133-b9840f95b435" />
-    <UnitTestResult executionId="7198b302-68b0-42ce-818d-c2f090f1f390" testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" testName="Private_repository_is_hidden_from_anonymous_users" computerName="68708b879f26" duration="00:00:02.1313880" startTime="2026-12-29T14:15:23.8249990+00:00" endTime="2026-12-29T14:15:25.9563862+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7198b302-68b0-42ce-818d-c2f090f1f390" />
-    <UnitTestResult executionId="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" testName="Valid_credentials_open_the_users_dashboard" computerName="68708b879f26" duration="00:00:02.7282310" startTime="2026-12-29T14:15:31.2314745+00:00" endTime="2026-12-29T14:15:33.9597057+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" />
-    <UnitTestResult executionId="177bd5b1-5422-462b-8991-6093992b19f5" testId="6c712cbe-774a-27ac-82ab-9203837b2a21" testName="Wrong_password_is_rejected_with_401" computerName="68708b879f26" duration="00:00:00.3491200" startTime="2026-12-29T14:15:24.5330565+00:00" endTime="2026-12-29T14:15:24.8821763+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="177bd5b1-5422-462b-8991-6093992b19f5" />
-    <UnitTestResult executionId="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" testName="Version_endpoint_reports_the_pinned_Gitea_version" computerName="68708b879f26" duration="00:00:00.7039630" startTime="2026-12-29T14:15:23.8246547+00:00" endTime="2026-12-29T14:15:24.5284291+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" />
-    <UnitTestResult executionId="595c124d-aaa3-4412-9ffa-4cc370061787" testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" testName="Admin_can_create_a_user_that_is_then_readable" computerName="68708b879f26" duration="00:00:01.6766620" startTime="2026-12-29T14:15:23.8249790+00:00" endTime="2026-12-29T14:15:25.5016397+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="595c124d-aaa3-4412-9ffa-4cc370061787" />
-    <UnitTestResult executionId="dca31efe-e33a-4695-bdab-79ec12d6f8b8" testId="272d2e18-da18-e7bf-41bc-62a73d76d003" testName="Issue_created_via_API_can_be_closed_in_the_UI" computerName="68708b879f26" duration="00:00:09.0919170" startTime="2026-12-29T14:15:24.8906540+00:00" endTime="2026-12-29T14:15:33.9825706+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dca31efe-e33a-4695-bdab-79ec12d6f8b8" />
-    <UnitTestResult executionId="67a97fa5-9da7-499a-8372-049369ed8947" testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" testName="Issue_lifecycle_open_then_closed" computerName="68708b879f26" duration="00:00:04.2648460" startTime="2026-12-29T14:15:23.8254991+00:00" endTime="2026-12-29T14:15:28.0903444+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67a97fa5-9da7-499a-8372-049369ed8947" />
-    <UnitTestResult executionId="5dea4a8b-4bd4-4799-a652-eceef229029d" testId="9f652b69-d540-0baa-e525-0cd5a6672009" testName="Wrong_password_shows_an_error_and_stays_on_login" computerName="68708b879f26" duration="00:00:01.1169250" startTime="2026-12-29T14:15:33.9617744+00:00" endTime="2026-12-29T14:15:35.0786990+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5dea4a8b-4bd4-4799-a652-eceef229029d" />
+    <UnitTestResult executionId="d96dd8b4-178b-4a7a-abf0-e45f540e1f2c" testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" testName="Private repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.8172710" startTime="2026-12-29T14:43:41.2754107+00:00" endTime="2026-12-29T14:43:43.0926816+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d96dd8b4-178b-4a7a-abf0-e45f540e1f2c" />
+    <UnitTestResult executionId="b768c8f2-9eed-41e4-aff9-eb43c89ec23a" testId="f0c51611-aa22-b21f-5729-4807dd4357d8" testName="Invalid_base_url_names_the_variable(&quot;h:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0006550" startTime="2026-12-29T14:43:36.2501815+00:00" endTime="2026-12-29T14:43:36.2508361+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b768c8f2-9eed-41e4-aff9-eb43c89ec23a" />
+    <UnitTestResult executionId="f32d3cbd-3005-4f30-9454-05ec717221c6" testId="ce265d08-e6dd-9230-c1c1-1d6d82675c4c" testName="Clean_strips_paste_artifacts(&quot;'secret value'&quot;,&quot;secret value&quot;)" computerName="68708b879f26" duration="00:00:00.0000250" startTime="2026-12-29T14:43:36.2171192+00:00" endTime="2026-12-29T14:43:36.2171443+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f32d3cbd-3005-4f30-9454-05ec717221c6" />
+    <UnitTestResult executionId="61446b4f-a94d-46a0-9f72-fbfb39ac6288" testId="acfa4865-7808-babc-e890-f88d09dbf6d6" testName="Invalid_base_url_names_the_variable(&quot;C:\\dev\\gitea&quot;)" computerName="68708b879f26" duration="00:00:00.0001050" startTime="2026-12-29T14:43:36.2510394+00:00" endTime="2026-12-29T14:43:36.2511445+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="61446b4f-a94d-46a0-9f72-fbfb39ac6288" />
+    <UnitTestResult executionId="44bf8784-c784-4ddb-b575-999466e18ee3" testId="8915ab7b-d739-97e2-9fad-c1f497c56dd9" testName="Clean_strips_paste_artifacts(&quot;\&quot;http://h:3000\&quot;&quot;,&quot;http://h:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0003070" startTime="2026-12-29T14:43:36.2167948+00:00" endTime="2026-12-29T14:43:36.2171017+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44bf8784-c784-4ddb-b575-999466e18ee3" />
+    <UnitTestResult executionId="1d918672-ea6f-42bd-8d02-77c89c52a521" testId="ad2b0402-8bcb-e0f5-56ba-06c793dcb733" testName="Clean_treats_blank_as_unset(&quot;\r&quot;)" computerName="68708b879f26" duration="00:00:00.0000100" startTime="2026-12-29T14:43:36.2182313+00:00" endTime="2026-12-29T14:43:36.2182417+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d918672-ea6f-42bd-8d02-77c89c52a521" />
+    <UnitTestResult executionId="a61ed2be-36a3-4743-b989-1d17330b5e4c" testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" testName="Admin_can_create_a_user_that_is_then_readable" computerName="68708b879f26" duration="00:00:01.8750840" startTime="2026-12-29T14:43:37.2934878+00:00" endTime="2026-12-29T14:43:39.1685717+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a61ed2be-36a3-4743-b989-1d17330b5e4c" />
+    <UnitTestResult executionId="20935f73-99c6-4197-bcad-98b5c7c0860c" testId="a3a589e8-6a0c-42ce-4597-af2eb9bfd011" testName="Base_url_is_normalised(&quot;http://h:3000/&quot;,&quot;http://h:3000/&quot;)" computerName="68708b879f26" duration="00:00:00.0005550" startTime="2026-12-29T14:43:36.2128968+00:00" endTime="2026-12-29T14:43:36.2134524+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20935f73-99c6-4197-bcad-98b5c7c0860c" />
+    <UnitTestResult executionId="0993c4c6-1abb-403a-aa4b-1702f64b3c68" testId="11d3fc11-2e42-4bb0-461b-2a5c1ec5716d" testName="Clean_treats_blank_as_unset(&quot;&quot;)" computerName="68708b879f26" duration="00:00:00.0002460" startTime="2026-12-29T14:43:36.2178479+00:00" endTime="2026-12-29T14:43:36.2180939+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0993c4c6-1abb-403a-aa4b-1702f64b3c68" />
+    <UnitTestResult executionId="5a609294-9a17-4ae6-90e7-5477081d9064" testId="41f3a20c-2ee2-045f-78d7-c7d352f7e646" testName="Dot_env_lines_tolerate_CRLF_comments_and_quotes" computerName="68708b879f26" duration="00:00:00.0165460" startTime="2026-12-29T14:43:36.2182666+00:00" endTime="2026-12-29T14:43:36.2348121+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a609294-9a17-4ae6-90e7-5477081d9064" />
+    <UnitTestResult executionId="8a10fc08-0dd5-490b-93c8-2dac7a6c66d3" testId="7e433bb8-dc6b-6855-80f1-28ba4a7b5a68" testName="Base_url_is_normalised(&quot;https://h/gitea?x=1#top&quot;,&quot;https://h/gitea/&quot;)" computerName="68708b879f26" duration="00:00:00.0000210" startTime="2026-12-29T14:43:36.2140415+00:00" endTime="2026-12-29T14:43:36.2140625+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a10fc08-0dd5-490b-93c8-2dac7a6c66d3" />
+    <UnitTestResult executionId="f7d658e1-6eac-47a3-8589-c7f0f79617bd" testId="247ee5fa-2f63-ddc1-a228-7f6b1e592122" testName="Base_url_is_normalised(&quot;http://h:3000&quot;,&quot;http://h:3000/&quot;)" computerName="68708b879f26" duration="00:00:00.0078520" startTime="2026-12-29T14:43:36.2030862+00:00" endTime="2026-12-29T14:43:36.2108186+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7d658e1-6eac-47a3-8589-c7f0f79617bd" />
+    <UnitTestResult executionId="21503ca3-6aff-443d-9afa-9729183265b6" testId="6c712cbe-774a-27ac-82ab-9203837b2a21" testName="Wrong_password_is_rejected_with_401" computerName="68708b879f26" duration="00:00:00.3214600" startTime="2026-12-29T14:43:37.9805483+00:00" endTime="2026-12-29T14:43:38.3020081+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="21503ca3-6aff-443d-9afa-9729183265b6" />
+    <UnitTestResult executionId="fe64e326-3a9a-4df3-9af8-4f3030f6940c" testId="15d16629-9916-4218-294b-7e0080fa6dc7" testName="Invalid_base_url_names_the_variable(&quot;ftp://h:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0001450" startTime="2026-12-29T14:43:36.2508808+00:00" endTime="2026-12-29T14:43:36.2510258+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fe64e326-3a9a-4df3-9af8-4f3030f6940c" />
+    <UnitTestResult executionId="c04053c6-6e45-4b78-b9f9-7c1709f1cf96" testId="272d2e18-da18-e7bf-41bc-62a73d76d003" testName="Issue_created_via_API_can_be_closed_in_the_UI" computerName="68708b879f26" duration="00:00:08.7096790" startTime="2026-12-29T14:43:38.3034314+00:00" endTime="2026-12-29T14:43:47.0131098+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c04053c6-6e45-4b78-b9f9-7c1709f1cf96" />
+    <UnitTestResult executionId="d0f884ed-0059-4559-8b9c-29b2e3292cb9" testId="8aef2c2b-29b0-d525-5fb9-3fd6ae143fc0" testName="Clean_strips_paste_artifacts(&quot;  http://h:3000  &quot;,&quot;http://h:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0004800" startTime="2026-12-29T14:43:36.2162781+00:00" endTime="2026-12-29T14:43:36.2167578+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0f884ed-0059-4559-8b9c-29b2e3292cb9" />
+    <UnitTestResult executionId="8dd95a06-ff88-47ee-88c4-d00210405571" testId="8f3cab01-7df6-3aa6-00e6-ef32bd1c9afb" testName="Clean_strips_paste_artifacts(&quot;abc\r&quot;,&quot;abc&quot;)" computerName="68708b879f26" duration="00:00:00.0000140" startTime="2026-12-29T14:43:36.2171532+00:00" endTime="2026-12-29T14:43:36.2171669+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8dd95a06-ff88-47ee-88c4-d00210405571" />
+    <UnitTestResult executionId="59042ec3-ac6f-40a5-b37d-bcf6d68d5f2f" testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" testName="Private_repository_is_hidden_from_anonymous_users" computerName="68708b879f26" duration="00:00:02.0428090" startTime="2026-12-29T14:43:37.2910489+00:00" endTime="2026-12-29T14:43:39.3338573+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59042ec3-ac6f-40a5-b37d-bcf6d68d5f2f" />
+    <UnitTestResult executionId="8b385f99-ba8e-4a3c-bb93-75a6c1974d6b" testId="3ae8dfe7-3195-099e-6a64-c59840776a81" testName="Base_url_is_normalised(&quot;http://h:3000//&quot;,&quot;http://h:3000/&quot;)" computerName="68708b879f26" duration="00:00:00.0004600" startTime="2026-12-29T14:43:36.2135020+00:00" endTime="2026-12-29T14:43:36.2139614+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b385f99-ba8e-4a3c-bb93-75a6c1974d6b" />
+    <UnitTestResult executionId="0869bfcf-d273-45e5-8f8a-676b321e23ce" testId="c8785325-3c5e-44dd-e9b7-0cac10e0d671" testName="Invalid_base_url_names_the_variable(&quot;localhost:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0152450" startTime="2026-12-29T14:43:36.2348956+00:00" endTime="2026-12-29T14:43:36.2501398+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0869bfcf-d273-45e5-8f8a-676b321e23ce" />
+    <UnitTestResult executionId="db7711f9-63d0-4c96-a8bb-23e9e7e673be" testId="032f3958-9947-a4b3-37f7-2a6fe36f92e4" testName="Clean_treats_blank_as_unset(&quot;   &quot;)" computerName="68708b879f26" duration="00:00:00.0000250" startTime="2026-12-29T14:43:36.2181125+00:00" endTime="2026-12-29T14:43:36.2181372+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="db7711f9-63d0-4c96-a8bb-23e9e7e673be" />
+    <UnitTestResult executionId="a7d852c3-1291-4273-860a-1c85a1513cb7" testId="1d1c9305-e458-5321-e7f8-3ccaf0381369" testName="Clean_strips_paste_artifacts(&quot;\&quot;abc'&quot;,&quot;\&quot;abc'&quot;)" computerName="68708b879f26" duration="00:00:00.0000210" startTime="2026-12-29T14:43:36.2172354+00:00" endTime="2026-12-29T14:43:36.2172562+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a7d852c3-1291-4273-860a-1c85a1513cb7" />
+    <UnitTestResult executionId="59ba8c22-faa3-48b2-9e75-b387d81cfd11" testId="76d27378-2e56-1308-0a4c-3c400eefd1eb" testName="Clean_strips_paste_artifacts(&quot;​abc﻿&quot;,&quot;abc&quot;)" computerName="68708b879f26" duration="00:00:00.0000230" startTime="2026-12-29T14:43:36.2171838+00:00" endTime="2026-12-29T14:43:36.2172065+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59ba8c22-faa3-48b2-9e75-b387d81cfd11" />
+    <UnitTestResult executionId="94d1c5c0-159d-4c81-b6b5-8a2b84988a00" testId="77342130-ddcc-af57-7861-1a4cab5f6b62" testName="Clean_treats_blank_as_unset(null)" computerName="68708b879f26" duration="00:00:00.0004370" startTime="2026-12-29T14:43:36.2173940+00:00" endTime="2026-12-29T14:43:36.2178305+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94d1c5c0-159d-4c81-b6b5-8a2b84988a00" />
+    <UnitTestResult executionId="2c45b9e9-0307-48c1-9cb8-53d22bde4215" testId="a5982c0b-6a49-0481-3f53-c465d74760eb" testName="User_creates_a_private_repository_through_the_form" computerName="68708b879f26" duration="00:00:05.4019009" startTime="2026-12-29T14:43:41.3390042+00:00" endTime="2026-12-29T14:43:46.7409050+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2c45b9e9-0307-48c1-9cb8-53d22bde4215" />
+    <UnitTestResult executionId="a533f942-146a-489c-9550-ccbbb0c173e3" testId="330860e2-9dd8-51fd-2548-1619bb08d889" testName="Base_url_is_normalised(&quot;HTTP://H:3000&quot;,&quot;http://h:3000/&quot;)" computerName="68708b879f26" duration="00:00:00.0000490" startTime="2026-12-29T14:43:36.2139820+00:00" endTime="2026-12-29T14:43:36.2140307+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a533f942-146a-489c-9550-ccbbb0c173e3" />
+    <UnitTestResult executionId="c74519e2-10e4-44a1-854f-88f9439265af" testId="9f652b69-d540-0baa-e525-0cd5a6672009" testName="Wrong_password_shows_an_error_and_stays_on_login" computerName="68708b879f26" duration="00:00:01.1951800" startTime="2026-12-29T14:43:47.5043968+00:00" endTime="2026-12-29T14:43:48.6995767+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c74519e2-10e4-44a1-854f-88f9439265af" />
+    <UnitTestResult executionId="d8589b40-6f3e-4e36-bfa9-f3081c6eb851" testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" testName="Valid_credentials_open_the_users_dashboard" computerName="68708b879f26" duration="00:00:02.5101320" startTime="2026-12-29T14:43:44.9941965+00:00" endTime="2026-12-29T14:43:47.5043287+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8589b40-6f3e-4e36-bfa9-f3081c6eb851" />
+    <UnitTestResult executionId="f1f212b5-237a-41ee-8e91-46aaaa78e3e6" testId="35f73e8a-4c34-3052-c10c-7d1d441d549d" testName="Invalid_base_url_names_the_variable(&quot;http//h:3000&quot;)" computerName="68708b879f26" duration="00:00:00.0001110" startTime="2026-12-29T14:43:36.2512624+00:00" endTime="2026-12-29T14:43:36.2513732+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1f212b5-237a-41ee-8e91-46aaaa78e3e6" />
+    <UnitTestResult executionId="3d93a721-1f69-47a5-872f-2892651b0209" testId="e10a4e08-3646-43bb-caa8-abd2e12ceb7d" testName="Clean_treats_blank_as_unset(&quot;\&quot;\&quot;&quot;)" computerName="68708b879f26" duration="00:00:00.0000190" startTime="2026-12-29T14:43:36.2182029+00:00" endTime="2026-12-29T14:43:36.2182214+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d93a721-1f69-47a5-872f-2892651b0209" />
+    <UnitTestResult executionId="de386926-3538-4d5b-86e4-00dc35f67a44" testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" testName="Version_endpoint_reports_the_pinned_Gitea_version" computerName="68708b879f26" duration="00:00:00.6867990" startTime="2026-12-29T14:43:37.2929190+00:00" endTime="2026-12-29T14:43:37.9797176+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de386926-3538-4d5b-86e4-00dc35f67a44" />
+    <UnitTestResult executionId="09031711-dc25-4c7b-a9ce-3cf3037b8ea0" testId="985383d2-04b6-8689-0c16-f54522754221" testName="Deleted_user_is_gone" computerName="68708b879f26" duration="00:00:01.4131800" startTime="2026-12-29T14:43:39.1707837+00:00" endTime="2026-12-29T14:43:40.5839633+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="09031711-dc25-4c7b-a9ce-3cf3037b8ea0" />
+    <UnitTestResult executionId="5633e939-095a-4578-bbd2-534b89ebc9f1" testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" testName="User_can_sign_out" computerName="68708b879f26" duration="00:00:04.3817020" startTime="2026-12-29T14:43:40.6052672+00:00" endTime="2026-12-29T14:43:44.9869690+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5633e939-095a-4578-bbd2-534b89ebc9f1" />
+    <UnitTestResult executionId="44a69578-c4a3-42e4-87f4-317a96919ce1" testId="57926454-e7e0-d2e4-040f-7dd0d5ec87fb" testName="Clean_strips_paste_artifacts(&quot;a\&quot;b&quot;,&quot;a\&quot;b&quot;)" computerName="68708b879f26" duration="00:00:00.0000110" startTime="2026-12-29T14:43:36.2172158+00:00" endTime="2026-12-29T14:43:36.2172272+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44a69578-c4a3-42e4-87f4-317a96919ce1" />
+    <UnitTestResult executionId="2ec7d42e-0b81-4dbe-b63b-419123ccdda7" testId="7d228632-1fb3-034c-a8a8-a5e683475f85" testName="Public repository round-trips through the API" computerName="68708b879f26" duration="00:00:01.9352830" startTime="2026-12-29T14:43:39.3339557+00:00" endTime="2026-12-29T14:43:41.2692384+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ec7d42e-0b81-4dbe-b63b-419123ccdda7" />
+    <UnitTestResult executionId="a306afc4-44ed-44a3-9f61-089a1a2d36a6" testId="40fa734b-8454-f43a-5f95-5fdaa39b8512" testName="Invalid_base_url_names_the_variable(&quot;/dev/gitea&quot;)" computerName="68708b879f26" duration="00:00:00.0000940" startTime="2026-12-29T14:43:36.2511569+00:00" endTime="2026-12-29T14:43:36.2512505+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a306afc4-44ed-44a3-9f61-089a1a2d36a6" />
+    <UnitTestResult executionId="78e278e7-e19c-4de7-b959-4e19f4bf3bf4" testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" testName="Issue_lifecycle_open_then_closed" computerName="68708b879f26" duration="00:00:04.0466190" startTime="2026-12-29T14:43:37.2899548+00:00" endTime="2026-12-29T14:43:41.3365733+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78e278e7-e19c-4de7-b959-4e19f4bf3bf4" />
   </Results>
   <TestDefinitions>
-    <UnitTest name="Deleted_user_is_gone" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="985383d2-04b6-8689-0c16-f54522754221">
-      <Execution id="56fc38a0-e013-4be9-b138-60790c786dea" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" />
-    </UnitTest>
-    <UnitTest name="Issue_created_via_API_can_be_closed_in_the_UI" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="272d2e18-da18-e7bf-41bc-62a73d76d003">
-      <Execution id="dca31efe-e33a-4695-bdab-79ec12d6f8b8" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" />
-    </UnitTest>
-    <UnitTest name="Issue_lifecycle_open_then_closed" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc8bf360-fbbe-5dd3-c279-795ca19e746b">
-      <Execution id="67a97fa5-9da7-499a-8372-049369ed8947" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" />
-    </UnitTest>
-    <UnitTest name="Wrong_password_shows_an_error_and_stays_on_login" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="9f652b69-d540-0baa-e525-0cd5a6672009">
-      <Execution id="5dea4a8b-4bd4-4799-a652-eceef229029d" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" />
-    </UnitTest>
-    <UnitTest name="Wrong_password_is_rejected_with_401" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="6c712cbe-774a-27ac-82ab-9203837b2a21">
-      <Execution id="177bd5b1-5422-462b-8991-6093992b19f5" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" />
-    </UnitTest>
-    <UnitTest name="Private repository round-trips through the API" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3">
-      <Execution id="2af0d28d-dae6-493c-b133-b9840f95b435" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" />
-    </UnitTest>
-    <UnitTest name="Admin_can_create_a_user_that_is_then_readable" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc332b2d-abe7-2a45-dc85-d0fc80da71eb">
-      <Execution id="595c124d-aaa3-4412-9ffa-4cc370061787" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" />
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;'secret value'&quot;,&quot;secret value&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="ce265d08-e6dd-9230-c1c1-1d6d82675c4c">
+      <Execution id="f32d3cbd-3005-4f30-9454-05ec717221c6" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;'secret value'&quot;,&quot;secret value&quot;)" />
     </UnitTest>
     <UnitTest name="Private_repository_is_hidden_from_anonymous_users" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a16fd4e2-c112-beac-8cdb-8781de3a7768">
-      <Execution id="7198b302-68b0-42ce-818d-c2f090f1f390" />
+      <Execution id="59042ec3-ac6f-40a5-b37d-bcf6d68d5f2f" />
       <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private_repository_is_hidden_from_anonymous_users" />
     </UnitTest>
-    <UnitTest name="User_creates_a_private_repository_through_the_form" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a5982c0b-6a49-0481-3f53-c465d74760eb">
-      <Execution id="e7f9d954-4256-4394-a0de-3994ed6ed6ea" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" />
+    <UnitTest name="Version_endpoint_reports_the_pinned_Gitea_version" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a8d92ebb-717e-69e2-2be2-daf5ab90aac6">
+      <Execution id="de386926-3538-4d5b-86e4-00dc35f67a44" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" />
     </UnitTest>
     <UnitTest name="User_can_sign_out" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="443b1be8-2839-bf7d-2f48-9bfb7447ed68">
-      <Execution id="c59a06e0-8f6d-493b-a1c7-1a04670162bf" />
+      <Execution id="5633e939-095a-4578-bbd2-534b89ebc9f1" />
       <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="User_can_sign_out" />
     </UnitTest>
-    <UnitTest name="Valid_credentials_open_the_users_dashboard" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b">
-      <Execution id="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" />
+    <UnitTest name="Clean_treats_blank_as_unset(null)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="77342130-ddcc-af57-7861-1a4cab5f6b62">
+      <Execution id="94d1c5c0-159d-4c81-b6b5-8a2b84988a00" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(null)" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;​abc﻿&quot;,&quot;abc&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="76d27378-2e56-1308-0a4c-3c400eefd1eb">
+      <Execution id="59ba8c22-faa3-48b2-9e75-b387d81cfd11" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;​abc﻿&quot;,&quot;abc&quot;)" />
+    </UnitTest>
+    <UnitTest name="Base_url_is_normalised(&quot;http://h:3000&quot;,&quot;http://h:3000/&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="247ee5fa-2f63-ddc1-a228-7f6b1e592122">
+      <Execution id="f7d658e1-6eac-47a3-8589-c7f0f79617bd" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000&quot;,&quot;http://h:3000/&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_treats_blank_as_unset(&quot;\&quot;\&quot;&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="e10a4e08-3646-43bb-caa8-abd2e12ceb7d">
+      <Execution id="3d93a721-1f69-47a5-872f-2892651b0209" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;\&quot;\&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="Admin_can_create_a_user_that_is_then_readable" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc332b2d-abe7-2a45-dc85-d0fc80da71eb">
+      <Execution id="a61ed2be-36a3-4743-b989-1d17330b5e4c" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" />
+    </UnitTest>
+    <UnitTest name="Clean_treats_blank_as_unset(&quot;   &quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="032f3958-9947-a4b3-37f7-2a6fe36f92e4">
+      <Execution id="db7711f9-63d0-4c96-a8bb-23e9e7e673be" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;   &quot;)" />
+    </UnitTest>
+    <UnitTest name="Deleted_user_is_gone" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="985383d2-04b6-8689-0c16-f54522754221">
+      <Execution id="09031711-dc25-4c7b-a9ce-3cf3037b8ea0" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;\&quot;abc'&quot;,&quot;\&quot;abc'&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="1d1c9305-e458-5321-e7f8-3ccaf0381369">
+      <Execution id="a7d852c3-1291-4273-860a-1c85a1513cb7" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;\&quot;abc'&quot;,&quot;\&quot;abc'&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;  http://h:3000  &quot;,&quot;http://h:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="8aef2c2b-29b0-d525-5fb9-3fd6ae143fc0">
+      <Execution id="d0f884ed-0059-4559-8b9c-29b2e3292cb9" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;  http://h:3000  &quot;,&quot;http://h:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Private repository round-trips through the API" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3">
+      <Execution id="d96dd8b4-178b-4a7a-abf0-e45f540e1f2c" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" />
+    </UnitTest>
+    <UnitTest name="Base_url_is_normalised(&quot;http://h:3000/&quot;,&quot;http://h:3000/&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a3a589e8-6a0c-42ce-4597-af2eb9bfd011">
+      <Execution id="20935f73-99c6-4197-bcad-98b5c7c0860c" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000/&quot;,&quot;http://h:3000/&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;\&quot;http://h:3000\&quot;&quot;,&quot;http://h:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="8915ab7b-d739-97e2-9fad-c1f497c56dd9">
+      <Execution id="44bf8784-c784-4ddb-b575-999466e18ee3" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;\&quot;http://h:3000\&quot;&quot;,&quot;http://h:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;a\&quot;b&quot;,&quot;a\&quot;b&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="57926454-e7e0-d2e4-040f-7dd0d5ec87fb">
+      <Execution id="44a69578-c4a3-42e4-87f4-317a96919ce1" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;a\&quot;b&quot;,&quot;a\&quot;b&quot;)" />
+    </UnitTest>
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;h:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="f0c51611-aa22-b21f-5729-4807dd4357d8">
+      <Execution id="b768c8f2-9eed-41e4-aff9-eb43c89ec23a" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;h:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_treats_blank_as_unset(&quot;\r&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="ad2b0402-8bcb-e0f5-56ba-06c793dcb733">
+      <Execution id="1d918672-ea6f-42bd-8d02-77c89c52a521" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;\r&quot;)" />
+    </UnitTest>
+    <UnitTest name="Base_url_is_normalised(&quot;HTTP://H:3000&quot;,&quot;http://h:3000/&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="330860e2-9dd8-51fd-2548-1619bb08d889">
+      <Execution id="a533f942-146a-489c-9550-ccbbb0c173e3" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;HTTP://H:3000&quot;,&quot;http://h:3000/&quot;)" />
+    </UnitTest>
+    <UnitTest name="Base_url_is_normalised(&quot;https://h/gitea?x=1#top&quot;,&quot;https://h/gitea/&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="7e433bb8-dc6b-6855-80f1-28ba4a7b5a68">
+      <Execution id="8a10fc08-0dd5-490b-93c8-2dac7a6c66d3" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;https://h/gitea?x=1#top&quot;,&quot;https://h/gitea/&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_treats_blank_as_unset(&quot;&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="11d3fc11-2e42-4bb0-461b-2a5c1ec5716d">
+      <Execution id="0993c4c6-1abb-403a-aa4b-1702f64b3c68" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="Issue_lifecycle_open_then_closed" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="cc8bf360-fbbe-5dd3-c279-795ca19e746b">
+      <Execution id="78e278e7-e19c-4de7-b959-4e19f4bf3bf4" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" />
+    </UnitTest>
+    <UnitTest name="Wrong_password_is_rejected_with_401" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="6c712cbe-774a-27ac-82ab-9203837b2a21">
+      <Execution id="21503ca3-6aff-443d-9afa-9729183265b6" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" />
+    </UnitTest>
+    <UnitTest name="Base_url_is_normalised(&quot;http://h:3000//&quot;,&quot;http://h:3000/&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="3ae8dfe7-3195-099e-6a64-c59840776a81">
+      <Execution id="8b385f99-ba8e-4a3c-bb93-75a6c1974d6b" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000//&quot;,&quot;http://h:3000/&quot;)" />
+    </UnitTest>
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;/dev/gitea&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="40fa734b-8454-f43a-5f95-5fdaa39b8512">
+      <Execution id="a306afc4-44ed-44a3-9f61-089a1a2d36a6" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;/dev/gitea&quot;)" />
+    </UnitTest>
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;C:\\dev\\gitea&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="acfa4865-7808-babc-e890-f88d09dbf6d6">
+      <Execution id="61446b4f-a94d-46a0-9f72-fbfb39ac6288" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;C:\\dev\\gitea&quot;)" />
+    </UnitTest>
+    <UnitTest name="Issue_created_via_API_can_be_closed_in_the_UI" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="272d2e18-da18-e7bf-41bc-62a73d76d003">
+      <Execution id="c04053c6-6e45-4b78-b9f9-7c1709f1cf96" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" />
+    </UnitTest>
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;http//h:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="35f73e8a-4c34-3052-c10c-7d1d441d549d">
+      <Execution id="f1f212b5-237a-41ee-8e91-46aaaa78e3e6" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;http//h:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Wrong_password_shows_an_error_and_stays_on_login" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="9f652b69-d540-0baa-e525-0cd5a6672009">
+      <Execution id="c74519e2-10e4-44a1-854f-88f9439265af" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" />
+    </UnitTest>
+    <UnitTest name="User_creates_a_private_repository_through_the_form" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a5982c0b-6a49-0481-3f53-c465d74760eb">
+      <Execution id="2c45b9e9-0307-48c1-9cb8-53d22bde4215" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" />
     </UnitTest>
     <UnitTest name="Public repository round-trips through the API" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="7d228632-1fb3-034c-a8a8-a5e683475f85">
-      <Execution id="91984bb4-84e6-442e-beac-4a4f47ad3585" />
+      <Execution id="2ec7d42e-0b81-4dbe-b63b-419123ccdda7" />
       <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Public repository round-trips through the API" />
     </UnitTest>
-    <UnitTest name="Version_endpoint_reports_the_pinned_Gitea_version" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="a8d92ebb-717e-69e2-2be2-daf5ab90aac6">
-      <Execution id="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" />
-      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" />
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;localhost:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="c8785325-3c5e-44dd-e9b7-0cac10e0d671">
+      <Execution id="0869bfcf-d273-45e5-8f8a-676b321e23ce" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;localhost:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Invalid_base_url_names_the_variable(&quot;ftp://h:3000&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="15d16629-9916-4218-294b-7e0080fa6dc7">
+      <Execution id="fe64e326-3a9a-4df3-9af8-4f3030f6940c" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;ftp://h:3000&quot;)" />
+    </UnitTest>
+    <UnitTest name="Clean_strips_paste_artifacts(&quot;abc\r&quot;,&quot;abc&quot;)" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="8f3cab01-7df6-3aa6-00e6-ef32bd1c9afb">
+      <Execution id="8dd95a06-ff88-47ee-88c4-d00210405571" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;abc\r&quot;,&quot;abc&quot;)" />
+    </UnitTest>
+    <UnitTest name="Valid_credentials_open_the_users_dashboard" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b">
+      <Execution id="d8589b40-6f3e-4e36-bfa9-f3081c6eb851" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" />
+    </UnitTest>
+    <UnitTest name="Dot_env_lines_tolerate_CRLF_comments_and_quotes" storage="/src/giteatests/bin/release/net10.0/giteatests.dll" id="41f3a20c-2ee2-045f-78d7-c7d352f7e646">
+      <Execution id="5a609294-9a17-4ae6-90e7-5477081d9064" />
+      <TestMethod codeBase="/src/GiteaTests/bin/Release/net10.0/GiteaTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="GiteaTests.UnitTests.SettingsParsingTests" name="Dot_env_lines_tolerate_CRLF_comments_and_quotes" />
     </UnitTest>
   </TestDefinitions>
   <TestEntries>
-    <TestEntry testId="a5982c0b-6a49-0481-3f53-c465d74760eb" executionId="e7f9d954-4256-4394-a0de-3994ed6ed6ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="7d228632-1fb3-034c-a8a8-a5e683475f85" executionId="91984bb4-84e6-442e-beac-4a4f47ad3585" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" executionId="c59a06e0-8f6d-493b-a1c7-1a04670162bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="985383d2-04b6-8689-0c16-f54522754221" executionId="56fc38a0-e013-4be9-b138-60790c786dea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" executionId="2af0d28d-dae6-493c-b133-b9840f95b435" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" executionId="7198b302-68b0-42ce-818d-c2f090f1f390" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" executionId="b404e348-ff7f-4ec8-938f-ef4cd612a9ec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="6c712cbe-774a-27ac-82ab-9203837b2a21" executionId="177bd5b1-5422-462b-8991-6093992b19f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" executionId="92e4af43-51b1-4ffc-8ad4-cc3b553c9aea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" executionId="595c124d-aaa3-4412-9ffa-4cc370061787" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="272d2e18-da18-e7bf-41bc-62a73d76d003" executionId="dca31efe-e33a-4695-bdab-79ec12d6f8b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" executionId="67a97fa5-9da7-499a-8372-049369ed8947" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="9f652b69-d540-0baa-e525-0cd5a6672009" executionId="5dea4a8b-4bd4-4799-a652-eceef229029d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1ae2d08-89e5-1bfb-7d7a-dc25c962c7d3" executionId="d96dd8b4-178b-4a7a-abf0-e45f540e1f2c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0c51611-aa22-b21f-5729-4807dd4357d8" executionId="b768c8f2-9eed-41e4-aff9-eb43c89ec23a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ce265d08-e6dd-9230-c1c1-1d6d82675c4c" executionId="f32d3cbd-3005-4f30-9454-05ec717221c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="acfa4865-7808-babc-e890-f88d09dbf6d6" executionId="61446b4f-a94d-46a0-9f72-fbfb39ac6288" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8915ab7b-d739-97e2-9fad-c1f497c56dd9" executionId="44bf8784-c784-4ddb-b575-999466e18ee3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ad2b0402-8bcb-e0f5-56ba-06c793dcb733" executionId="1d918672-ea6f-42bd-8d02-77c89c52a521" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cc332b2d-abe7-2a45-dc85-d0fc80da71eb" executionId="a61ed2be-36a3-4743-b989-1d17330b5e4c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3a589e8-6a0c-42ce-4597-af2eb9bfd011" executionId="20935f73-99c6-4197-bcad-98b5c7c0860c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="11d3fc11-2e42-4bb0-461b-2a5c1ec5716d" executionId="0993c4c6-1abb-403a-aa4b-1702f64b3c68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="41f3a20c-2ee2-045f-78d7-c7d352f7e646" executionId="5a609294-9a17-4ae6-90e7-5477081d9064" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7e433bb8-dc6b-6855-80f1-28ba4a7b5a68" executionId="8a10fc08-0dd5-490b-93c8-2dac7a6c66d3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="247ee5fa-2f63-ddc1-a228-7f6b1e592122" executionId="f7d658e1-6eac-47a3-8589-c7f0f79617bd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c712cbe-774a-27ac-82ab-9203837b2a21" executionId="21503ca3-6aff-443d-9afa-9729183265b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="15d16629-9916-4218-294b-7e0080fa6dc7" executionId="fe64e326-3a9a-4df3-9af8-4f3030f6940c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="272d2e18-da18-e7bf-41bc-62a73d76d003" executionId="c04053c6-6e45-4b78-b9f9-7c1709f1cf96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8aef2c2b-29b0-d525-5fb9-3fd6ae143fc0" executionId="d0f884ed-0059-4559-8b9c-29b2e3292cb9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8f3cab01-7df6-3aa6-00e6-ef32bd1c9afb" executionId="8dd95a06-ff88-47ee-88c4-d00210405571" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a16fd4e2-c112-beac-8cdb-8781de3a7768" executionId="59042ec3-ac6f-40a5-b37d-bcf6d68d5f2f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3ae8dfe7-3195-099e-6a64-c59840776a81" executionId="8b385f99-ba8e-4a3c-bb93-75a6c1974d6b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8785325-3c5e-44dd-e9b7-0cac10e0d671" executionId="0869bfcf-d273-45e5-8f8a-676b321e23ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="032f3958-9947-a4b3-37f7-2a6fe36f92e4" executionId="db7711f9-63d0-4c96-a8bb-23e9e7e673be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d1c9305-e458-5321-e7f8-3ccaf0381369" executionId="a7d852c3-1291-4273-860a-1c85a1513cb7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76d27378-2e56-1308-0a4c-3c400eefd1eb" executionId="59ba8c22-faa3-48b2-9e75-b387d81cfd11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77342130-ddcc-af57-7861-1a4cab5f6b62" executionId="94d1c5c0-159d-4c81-b6b5-8a2b84988a00" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5982c0b-6a49-0481-3f53-c465d74760eb" executionId="2c45b9e9-0307-48c1-9cb8-53d22bde4215" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="330860e2-9dd8-51fd-2548-1619bb08d889" executionId="a533f942-146a-489c-9550-ccbbb0c173e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f652b69-d540-0baa-e525-0cd5a6672009" executionId="c74519e2-10e4-44a1-854f-88f9439265af" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be569e0f-7b1d-cb39-5dbe-dc77effa0d6b" executionId="d8589b40-6f3e-4e36-bfa9-f3081c6eb851" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="35f73e8a-4c34-3052-c10c-7d1d441d549d" executionId="f1f212b5-237a-41ee-8e91-46aaaa78e3e6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e10a4e08-3646-43bb-caa8-abd2e12ceb7d" executionId="3d93a721-1f69-47a5-872f-2892651b0209" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a8d92ebb-717e-69e2-2be2-daf5ab90aac6" executionId="de386926-3538-4d5b-86e4-00dc35f67a44" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="985383d2-04b6-8689-0c16-f54522754221" executionId="09031711-dc25-4c7b-a9ce-3cf3037b8ea0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="443b1be8-2839-bf7d-2f48-9bfb7447ed68" executionId="5633e939-095a-4578-bbd2-534b89ebc9f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57926454-e7e0-d2e4-040f-7dd0d5ec87fb" executionId="44a69578-c4a3-42e4-87f4-317a96919ce1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d228632-1fb3-034c-a8a8-a5e683475f85" executionId="2ec7d42e-0b81-4dbe-b63b-419123ccdda7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="40fa734b-8454-f43a-5f95-5fdaa39b8512" executionId="a306afc4-44ed-44a3-9f61-089a1a2d36a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cc8bf360-fbbe-5dd3-c279-795ca19e746b" executionId="78e278e7-e19c-4de7-b959-4e19f4bf3bf4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
   </TestEntries>
   <TestLists>
     <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
     <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
   </TestLists>
   <ResultSummary outcome="Completed">
-    <Counters total="13" executed="13" passed="13" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Counters total="37" executed="37" passed="37" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
     <Output>
       <StdOut>NUnit Adapter 6.4.0.0: Test execution started
 Running all tests in /src/GiteaTests/bin/Release/net10.0/GiteaTests.dll
-   NUnit3TestExecutor discovered 13 of 13 NUnit test cases using Current Discovery mode, Non-Explicit run
-[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+   NUnit3TestExecutor discovered 37 of 37 NUnit test cases using Current Discovery mode, Non-Explicit run
+[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-164044-docker/artifacts }
 [sweep before run] removed 0 stale test user(s)
-[cleanup] could not delete t-user-60d632ef: http://localhost:3000/api/v1/admin/users/t-user-60d632ef?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-60d632ef]","url":"http://localhost:3000/api/swagger"}
-[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[cleanup] could not delete t-user-3768882b: http://localhost:3000/api/v1/admin/users/t-user-3768882b?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-3768882b]","url":"http://localhost:3000/api/swagger"}
+[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-164044-docker/artifacts }
 [sweep after run] removed 0 stale test user(s)
 </StdOut>
     </Output>

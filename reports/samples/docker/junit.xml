@@ -1,28 +1,52 @@
 <testsuites>
-  <testsuite name="GiteaTests.dll" tests="13" skipped="0" failures="0" errors="0" time="36.660169" timestamp="2026-12-29T14:15:21" hostname="68708b879f26" id="0" package="GiteaTests.dll">
+  <testsuite name="GiteaTests.dll" tests="37" skipped="0" failures="0" errors="0" time="36.3805549" timestamp="2026-12-29T14:43:35" hostname="68708b879f26" id="0" package="GiteaTests.dll">
     <properties />
-    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" time="0.7039630" />
-    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" time="0.3491200" />
-    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" time="1.6766620" />
-    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private_repository_is_hidden_from_anonymous_users" time="2.1313880" />
-    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" time="1.4255440" />
-    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Public repository round-trips through the API" time="1.9327720" />
-    <testcase classname="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" time="4.2648460" />
-    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" time="1.6923130" />
-    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="User_can_sign_out" time="4.2946890" />
-    <testcase classname="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" time="5.2517990" />
-    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" time="2.7282310" />
-    <testcase classname="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" time="9.0919170" />
-    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" time="1.1169250" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000&quot;,&quot;http://h:3000/&quot;)" time="0.0078520" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000/&quot;,&quot;http://h:3000/&quot;)" time="0.0005550" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;http://h:3000//&quot;,&quot;http://h:3000/&quot;)" time="0.0004600" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;HTTP://H:3000&quot;,&quot;http://h:3000/&quot;)" time="0.0000490" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Base_url_is_normalised(&quot;https://h/gitea?x=1#top&quot;,&quot;https://h/gitea/&quot;)" time="0.0000210" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;  http://h:3000  &quot;,&quot;http://h:3000&quot;)" time="0.0004800" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;\&quot;http://h:3000\&quot;&quot;,&quot;http://h:3000&quot;)" time="0.0003070" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;'secret value'&quot;,&quot;secret value&quot;)" time="0.0000250" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;abc\r&quot;,&quot;abc&quot;)" time="0.0000140" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;​abc﻿&quot;,&quot;abc&quot;)" time="0.0000230" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;a\&quot;b&quot;,&quot;a\&quot;b&quot;)" time="0.0000110" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_strips_paste_artifacts(&quot;\&quot;abc'&quot;,&quot;\&quot;abc'&quot;)" time="0.0000210" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(null)" time="0.0004370" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;&quot;)" time="0.0002460" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;   &quot;)" time="0.0000250" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;\&quot;\&quot;&quot;)" time="0.0000190" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Clean_treats_blank_as_unset(&quot;\r&quot;)" time="0.0000100" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Dot_env_lines_tolerate_CRLF_comments_and_quotes" time="0.0165460" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;localhost:3000&quot;)" time="0.0152450" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;h:3000&quot;)" time="0.0006550" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;ftp://h:3000&quot;)" time="0.0001450" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;C:\\dev\\gitea&quot;)" time="0.0001050" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;/dev/gitea&quot;)" time="0.0000940" />
+    <testcase classname="GiteaTests.UnitTests.SettingsParsingTests" name="Invalid_base_url_names_the_variable(&quot;http//h:3000&quot;)" time="0.0001110" />
+    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Version_endpoint_reports_the_pinned_Gitea_version" time="0.6867990" />
+    <testcase classname="GiteaTests.Tests.ApiTests.ServerApiTests" name="Wrong_password_is_rejected_with_401" time="0.3214600" />
+    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Admin_can_create_a_user_that_is_then_readable" time="1.8750840" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private_repository_is_hidden_from_anonymous_users" time="2.0428090" />
+    <testcase classname="GiteaTests.Tests.ApiTests.UserApiTests" name="Deleted_user_is_gone" time="1.4131800" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Public repository round-trips through the API" time="1.9352830" />
+    <testcase classname="GiteaTests.Tests.ApiTests.IssueApiTests" name="Issue_lifecycle_open_then_closed" time="4.0466190" />
+    <testcase classname="GiteaTests.Tests.ApiTests.RepositoryApiTests" name="Private repository round-trips through the API" time="1.8172710" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="User_can_sign_out" time="4.3817020" />
+    <testcase classname="GiteaTests.Tests.UiTests.RepositoryUiTests" name="User_creates_a_private_repository_through_the_form" time="5.4019009" />
+    <testcase classname="GiteaTests.Tests.UiTests.IssueUiTests" name="Issue_created_via_API_can_be_closed_in_the_UI" time="8.7096790" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Valid_credentials_open_the_users_dashboard" time="2.5101320" />
+    <testcase classname="GiteaTests.Tests.UiTests.LoginTests" name="Wrong_password_shows_an_error_and_stays_on_login" time="1.1951800" />
     <system-out>
 Test Framework Informational Messages:
 NUnit Adapter 6.4.0.0: Test execution started
 Running all tests in /src/GiteaTests/bin/Release/net10.0/GiteaTests.dll
-   NUnit3TestExecutor discovered 13 of 13 NUnit test cases using Current Discovery mode, Non-Explicit run
-[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+   NUnit3TestExecutor discovered 37 of 37 NUnit test cases using Current Discovery mode, Non-Explicit run
+[sweep before run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-164044-docker/artifacts }
 [sweep before run] removed 0 stale test user(s)
-[cleanup] could not delete t-user-60d632ef: http://localhost:3000/api/v1/admin/users/t-user-60d632ef?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-60d632ef]","url":"http://localhost:3000/api/swagger"}
-[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-160808-docker/artifacts }
+[cleanup] could not delete t-user-3768882b: http://localhost:3000/api/v1/admin/users/t-user-3768882b?purge=true → expected HTTP 204 but got 404: {"message":"user redirect does not exist [name: t-user-3768882b]","url":"http://localhost:3000/api/swagger"}
+[sweep after run] TestSettings { BaseUrl = http://localhost:3000/, AdminUser = qa-admin, AdminPassword = ***, ArtifactsDir = /reports/20261229-164044-docker/artifacts }
 [sweep after run] removed 0 stale test user(s)
 </system-out>
   </testsuite>
