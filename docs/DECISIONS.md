@@ -47,9 +47,10 @@ holds only non-secret settings. Compose refuses to start without them (`${VAR:?}
 the password from the environment only. `ToString()` on settings and test users redacts passwords. CI
 generates per-run values and masks them in logs. Printing is suppressed when `CI` is set.
 
-On a test machine where the suite is run from an IDE, `GITEA_URL` and `GITEA_ADMIN_PASSWORD` may be set as
-user environment variables (Windows: *Edit environment variables for your account*), so the IDE can be
-started normally. They then live in that user's profile on that machine, never in the repository.
+On a test machine where the suite is run from an IDE, `GITEA_URL` and `GITEA_ADMIN_PASSWORD` may instead come
+from user environment variables or from a git-ignored `.env.local` at the repository root, so values survive IDE
+restarts. Either way they stay on that machine and never enter the repository; gitleaks in CI is the backstop.
+Secrets are never read from the committed `.env`.
 
 **Trade-off:** a new shell without exported values generates new credentials, which requires
 `reset-app.sh`. Values passed as container environment variables are visible to `docker inspect` on

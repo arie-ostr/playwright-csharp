@@ -35,7 +35,13 @@ Gitea must already be running (see [Quick start](#quick-start) on the Gitea host
 
 **One time per PC**
 1. Install VS Code, Google Chrome and the .NET 10 SDK (https://dotnet.microsoft.com/download/dotnet/10.0).
-2. Tell the tests where Gitea is and give them the admin password. On Windows: Start, type
+2. Tell the tests where Gitea is and give them the admin password. Simplest: create a file named
+   `.env.local` in the repository root (it's git-ignored, so it never gets committed) containing
+   ```
+   GITEA_URL=http://<gitea-host>:3000
+   GITEA_ADMIN_PASSWORD=<from ./scripts/show-creds.sh on the Gitea host>
+   ```
+   It survives reloads and restarts. Or, instead of the file, set user environment variables. On Windows: Start, type
    *environment variables*, open **Edit environment variables for your account**, and add (**New...**):
 
    | Variable | Value |
@@ -45,7 +51,7 @@ Gitea must already be running (see [Quick start](#quick-start) on the Gitea host
 
    On macOS/Linux, export both in your shell profile instead. They're stored in your user profile
    on this PC, not in the repository.
-3. Quit VS Code completely so it picks them up.
+3. If you used environment variables, quit VS Code completely so it picks them up (not needed for `.env.local`).
 
 **Every time**
 1. **File > Open Folder** and pick the cloned `playwright-csharp` folder. Accept the prompt to install the
@@ -98,8 +104,10 @@ For IDE runs see [Run the tests in VS Code](#run-the-tests-in-vs-code).
 
 ## Credentials
 
-Credentials are generated per environment and held **only in shell environment variables**. They
-are never written to a file or committed.
+Credentials are generated per environment and held in shell environment variables on the Gitea host;
+they are never committed. On a test machine the tests also read a git-ignored `.env.local` at the repository
+root (`GITEA_URL`, `GITEA_ADMIN_PASSWORD`), which is convenient for IDE runs. Lookup order: environment, then
+`.env.local`, then `.env` (non-secret values only).
 
 ```bash
 source scripts/secrets.sh     # generate (or keep already-exported) values, and print them

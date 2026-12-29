@@ -1,17 +1,18 @@
 namespace GiteaTests.Config;
 
 /// <summary>
-/// Minimal KEY=VALUE reader for the repository's <c>.env</c> (non-secret settings only).
+/// Minimal KEY=VALUE reader for the repository's <c>.env</c> and <c>.env.local</c> files.
 /// Searches upward from the test binary directory. Follows Docker Compose's rules where they matter:
 /// <c>#</c> starts a comment line, and in an unquoted value <c> #</c> starts an inline comment.
 /// </summary>
 internal static class DotEnvFile
 {
-    public static IReadOnlyDictionary<string, string> FindAndRead()
+    /// <param name="fileName"><c>.env</c> (committed, non-secret) or <c>.env.local</c> (git-ignored, per machine).</param>
+    public static IReadOnlyDictionary<string, string> FindAndRead(string fileName = ".env")
     {
         for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir is not null; dir = dir.Parent)
         {
-            var candidate = Path.Combine(dir.FullName, ".env");
+            var candidate = Path.Combine(dir.FullName, fileName);
             if (File.Exists(candidate))
             {
                 return Parse(File.ReadAllLines(candidate));
