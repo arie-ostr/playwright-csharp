@@ -31,7 +31,7 @@ export ARTIFACTS_DIR="$out/artifacts"     # failed-test traces go here
 [[ $headed == 1 ]] && export HEADED=1     # Playwright's built-in switch for a visible browser
 
 set +e
-dotnet test tests/GiteaTests \
+dotnet test tests/GiteaTests --settings tests/GiteaTests/headless.runsettings \
   "${filter[@]}" \
   --results-directory "$out" \
   --logger "trx;LogFileName=results.trx" \

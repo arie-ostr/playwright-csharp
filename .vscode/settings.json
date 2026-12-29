@@ -1,7 +1,8 @@
 {
   // Tests run from the Testing panel use this file: your installed Google Chrome,
-  // visible window, 1 worker, so you can watch each test. CI and Docker use .runsettings.
-  "dotnet.unitTests.runSettingsPath": "tests/GiteaTests/ide.runsettings",
+  // visible window, 1 worker, so you can watch each test (also the project default). Scripts, Docker and CI
+  // pass headless.runsettings explicitly.
+  "dotnet.unitTests.runSettingsPath": "tests/GiteaTests/visible.runsettings",
   "dotnet.defaultSolution": "GiteaPlaywright.slnx",
   "files.exclude": { "**/bin": true, "**/obj": true }
 }

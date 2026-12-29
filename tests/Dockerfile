@@ -31,7 +31,7 @@ RUN dotnet build GiteaTests -c Release --no-restore && chmod -R a+rX /src /opt/n
 #    TEST_WORKERS and RUN_ID come from docker-compose.yml.
 CMD ["/bin/sh", "-c", "\
     out=/reports/${RUN_ID:-docker}; mkdir -p $out; \
-    ARTIFACTS_DIR=$out/artifacts dotnet test GiteaTests -c Release --no-build \
+    ARTIFACTS_DIR=$out/artifacts dotnet test GiteaTests -c Release --no-build --settings GiteaTests/headless.runsettings \
       --results-directory $out \
       --logger 'trx;LogFileName=results.trx' \
       --logger 'html;LogFileName=results.html' \

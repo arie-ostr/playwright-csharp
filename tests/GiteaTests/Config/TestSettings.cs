@@ -46,10 +46,7 @@ public sealed class TestSettings
         string GetSecret(string name) =>
             SettingText.Clean(Environment.GetEnvironmentVariable(name))
             ?? (dotEnvLocal.TryGetValue(name, out var local) ? local : null)
-            ?? throw new InvalidOperationException(
-                $"Secret '{name}' is not set. Export it in the shell you start the tests (or your IDE) from, " +
-                "or put it in .env.local at the repository root (git-ignored). Value: ./scripts/show-creds.sh " +
-                "on the Gitea machine. See README, 'Credentials'.");
+            ?? throw new InvalidOperationException(MissingSecretMessage(name, dotEnvLocal));
 
         var url = Lookup("GITEA_URL") ?? ("http://localhost:3000", "the default");
 
@@ -61,6 +58,18 @@ public sealed class TestSettings
             ArtifactsDir = Path.GetFullPath(Get("ARTIFACTS_DIR",
                 fallback: Path.Combine(TestContext.CurrentContext.WorkDirectory, "artifacts"))),
         };
+    }
+
+    private static string MissingSecretMessage(string name, IReadOnlyDictionary<string, string> dotEnvLocal)
+    {
+        var local = DotEnvFile.Find(".env.local");
+        var found = local is null
+            ? $"No .env.local was found in {AppContext.BaseDirectory} or any folder above it."
+            : $"{local} was found but has no {name} line (keys in it: " +
+              (dotEnvLocal.Count == 0 ? "none" : string.Join(", ", dotEnvLocal.Keys)) + ").";
+        return $"Secret '{name}' is not set. {found} Fix: put the line {name}=<value> in .env.local at the " +
+               "repository root (git-ignored), or set it as an environment variable before starting the IDE. " +
+               "Value: ./scripts/show-creds.sh on the Gitea machine. See README, 'Credentials'.";
     }
 
     /// <summary>Redacts the password so settings can be logged safely.</summary>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Default settings (wired in GiteaTests.csproj): used by VS Code, Visual Studio and plain "dotnet test".
+  Your installed Google Chrome, a VISIBLE window, one test at a time, slowed slightly so you can follow along.
+  Scripts, Docker and CI pass headless.runsettings instead (no screen there).
+  GITEA_URL and GITEA_ADMIN_PASSWORD: environment, or .env.local at the repository root. See README.
+-->
+<RunSettings>
+  <NUnit>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+  </NUnit>
+  <Playwright>
+    <BrowserName>chromium</BrowserName>
+    <ExpectTimeout>5000</ExpectTimeout>
+    <LaunchOptions>
+      <Channel>chrome</Channel>
+      <Headless>false</Headless>
+      <SlowMo>250</SlowMo>   <!-- pause 250 ms between actions so a human can see them -->
+    </LaunchOptions>
+  </Playwright>
+</RunSettings>

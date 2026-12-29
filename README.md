@@ -66,12 +66,12 @@ Gitea must already be running (see [Quick start](#quick-start) on the Gitea host
    the Testing panel and choose **Debug Test**.
 
 **Headless instead of visible:** **File > Preferences > Settings**, search for *run settings path*,
-and change **Dotnet › Unit Tests: Run Settings Path** from `tests/GiteaTests/ide.runsettings` to
-`tests/GiteaTests/.runsettings` (headless, 4 tests in parallel). Change it back to watch again.
+and change **Dotnet › Unit Tests: Run Settings Path** from `tests/GiteaTests/visible.runsettings` to
+`tests/GiteaTests/headless.runsettings` (headless, 4 tests in parallel). Change it back to watch again.
 
-**Visual Studio 2026:** open `GiteaPlaywright.slnx`, then use **Test > Test Explorer > Run All**. It runs headless by
-default; for visible Chrome choose **Test > Configure Run Settings > Select Solution Wide runsettings File**
-and pick `tests/GiteaTests/ide.runsettings`.
+**Visual Studio 2026:** open `GiteaPlaywright.slnx`, then use **Test > Test Explorer > Run All**: visible Chrome by
+default. For headless choose **Test > Configure Run Settings > Select Solution Wide runsettings File** and pick
+`tests/GiteaTests/headless.runsettings`.
 
 ## Quick start
 
@@ -94,12 +94,13 @@ Reports: `reports/latest/results.html`. Gitea: http://localhost:3000.
 | Serial execution | `TEST_WORKERS=1 ./scripts/run-tests-local.sh` |
 | Windows (PowerShell or cmd) | `scripts\run-tests.cmd` (options: `-Headed`, `-Workers 1`, `-Filter Category=UI`, `-Open`) |
 | Unit tests only (no Gitea needed) | `dotnet test tests/GiteaTests --filter Category=Unit` |
-| Plain `dotnet test` | `dotnet test tests/GiteaTests -- Playwright.LaunchOptions.Channel=chrome` |
+| Plain `dotnet test` (visible Chrome, 1 worker) | `dotnet test tests/GiteaTests` |
 | Open a failure trace | `./scripts/show-trace.sh reports/latest/artifacts/<test>.trace.zip`, or drop the file on https://trace.playwright.dev (opens locally, any OS) |
 | Record locators | `./scripts/playwright.sh codegen --target csharp-nunit http://localhost:3000` |
 | Reset the application | `./scripts/reset-app.sh` |
 
-Command-line runs are headless unless `--headed` (or `-Headed` on Windows, or `HEADED=1`) is given.
+The run scripts are headless unless `--headed` (or `-Headed` on Windows, or `HEADED=1`) is given. Plain
+`dotnet test` and IDE runs show Chrome by default (`visible.runsettings`).
 For IDE runs see [Run the tests in VS Code](#run-the-tests-in-vs-code).
 
 ## Credentials
@@ -231,8 +232,8 @@ are required.
 │       ├── Infrastructure/   test base classes (lifecycle, tracing, cleanup)
 │       ├── Support/          test data
 │       ├── Config/           settings resolution
-│       ├── .runsettings      CLI/CI defaults
-│       └── ide.runsettings   IDE defaults
+│       ├── visible.runsettings   default: visible Chrome, 1 worker (IDEs, plain dotnet test)
+│       └── headless.runsettings  headless, 4 workers (scripts, Docker, CI)
 ├── reports/
 └── docs/
 ```

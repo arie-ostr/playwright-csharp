@@ -77,7 +77,7 @@ Self-registration is disabled, matching a typical managed deployment.
 
 ## D8 Parallelism
 
-`[assembly: Parallelizable(ParallelScope.Fixtures)]` with 4 workers (`.runsettings`), plus
+`[assembly: Parallelizable(ParallelScope.Fixtures)]` with 4 workers in headless runs (`headless.runsettings`; scripts, Docker, CI) and 1 in visible runs (`visible.runsettings`, the project default for IDEs and plain `dotnet test`), plus
 `FixtureLifeCycle.InstancePerTestCase` so per-test state is never shared. Each test has an isolated
 browser context. The IDE profile runs one worker with a visible browser.
 

@@ -50,7 +50,7 @@ General playbook when a selector looks ugly:
 Count of `Thread.Sleep`, `Task.Delay` and `WaitForTimeoutAsync` in this repo: **0**.
 
 - Actions auto-wait (visible, enabled, stable, not covered).
-- Assertions on the page use `Expect(...)`, which retries until true (5 s, `.runsettings`).
+- Assertions on the page use `Expect(...)`, which retries until true (5 s, set in both `.runsettings` files).
 - Navigation: page objects don't wait for "load". The next locator action waits for its element.
   The one exception is `LoginPage.LoginAsync`, which waits for the URL to leave `/user/login`. That is a
   *condition* (the login completed), so a test that navigates immediately afterwards cannot interrupt it.

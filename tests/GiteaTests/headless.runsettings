@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Default test-run settings, picked up automatically by "dotnet test"
-  (wired in GiteaTests.csproj). Any value can be overridden on the command line,
+  Headless, 4 tests in parallel: used by the run scripts, Docker and CI ("dotnet test [double-dash]settings
+  tests/GiteaTests/headless.runsettings"). Any value can be overridden on the command line,
   after a double dash, for example (shown without the dashes, which XML comments forbid):
 
     dotnet test [double-dash] Playwright.LaunchOptions.Channel=chrome   use installed Google Chrome

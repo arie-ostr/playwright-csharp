@@ -8,17 +8,21 @@ namespace GiteaTests.Config;
 internal static class DotEnvFile
 {
     /// <param name="fileName"><c>.env</c> (committed, non-secret) or <c>.env.local</c> (git-ignored, per machine).</param>
-    public static IReadOnlyDictionary<string, string> FindAndRead(string fileName = ".env")
+    public static IReadOnlyDictionary<string, string> FindAndRead(string fileName = ".env") =>
+        Find(fileName) is { } path ? Parse(File.ReadAllLines(path)) : new Dictionary<string, string>();
+
+    /// <summary>Full path of the nearest <paramref name="fileName"/> at or above the test binaries, or null.</summary>
+    public static string? Find(string fileName)
     {
         for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir is not null; dir = dir.Parent)
         {
             var candidate = Path.Combine(dir.FullName, fileName);
             if (File.Exists(candidate))
             {
-                return Parse(File.ReadAllLines(candidate));
+                return candidate;
             }
         }
-        return new Dictionary<string, string>();
+        return null;
     }
 
     internal static Dictionary<string, string> Parse(IEnumerable<string> lines)

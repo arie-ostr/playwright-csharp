@@ -40,7 +40,7 @@ $env:ARTIFACTS_DIR = Join-Path $out 'artifacts'
 if ($Headed) { $env:HEADED = '1' } else { Remove-Item Env:HEADED -ErrorAction SilentlyContinue }
 
 $dotnetArgs = @(
-    'test', 'tests/GiteaTests',
+    'test', 'tests/GiteaTests', '--settings', 'tests/GiteaTests/headless.runsettings',
     '--results-directory', $out,
     '--logger', 'trx;LogFileName=results.trx',
     '--logger', 'html;LogFileName=results.html',
