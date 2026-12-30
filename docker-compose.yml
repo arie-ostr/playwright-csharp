@@ -86,7 +86,7 @@ services:
     volumes:
       - gitea-data:/data
     user: "1000:1000"   # the same "git" user Gitea runs as, so file permissions match
-    entrypoint: ["/bin/sh", "/scripts/create-admin.sh"]
+    entrypoint: ["/bin/sh", "/scripts/create-admin.sh"]  # [[N27]]
     configs:
       - source: create-admin
         target: /scripts/create-admin.sh
@@ -102,7 +102,7 @@ services:
         condition: service_completed_successfully
     # Share the gitea container's network: inside it, "localhost:<port>" IS Gitea, so the
     # tests use the exact same URL as Gitea's ROOT_URL. No "gitea:3000 vs localhost" mismatch.
-    network_mode: "service:gitea"
+    network_mode: "service:gitea"  # [[N28]]
     environment:
       # Always localhost: inside Gitea's network namespace that IS Gitea, whatever GITEA_URL
       # the host uses (e.g. a Tailscale name, which may not resolve inside a container).

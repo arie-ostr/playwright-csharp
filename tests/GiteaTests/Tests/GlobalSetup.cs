@@ -11,7 +11,7 @@ namespace GiteaTests.Tests;
 /// The age filter keeps a concurrent run against the same Gitea unaffected.
 /// Full reset: <c>./scripts/reset-app.sh</c>.
 /// </summary>
-[SetUpFixture]
+[SetUpFixture]  // [[N12]]
 public class GlobalSetup
 {
     [OneTimeSetUp]

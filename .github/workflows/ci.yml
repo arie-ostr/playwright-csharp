@@ -15,7 +15,7 @@ permissions:
   checks: write             # lets the JUnit report show up as a check with per-test results
 
 jobs:
-  gate:
+  gate:  # [[N30]]
     runs-on: ubuntu-latest
     outputs:
       active: ${{ steps.date.outputs.active }}

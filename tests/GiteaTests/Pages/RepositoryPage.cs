@@ -22,7 +22,7 @@ public sealed class RepositoryPage(IPage page) : BasePage(page)
     public async Task<IssueListPage> GoToIssuesAsync()
     {
         // Scoped to the main landmark: the global navbar also has an "Issues" link.
-        await Page.GetByRole(AriaRole.Main).GetByRole(AriaRole.Link, new() { Name = "Issues" }).ClickAsync();
+        await Page.GetByRole(AriaRole.Main).GetByRole(AriaRole.Link, new() { Name = "Issues" }).ClickAsync();  // [[N20]]
         return new IssueListPage(Page);
     }
 }

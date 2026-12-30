@@ -11,7 +11,7 @@
 <RunSettings>
   <NUnit>
     <!-- Up to 4 test classes run at the same time (see Usings.cs). -->
-    <NumberOfTestWorkers>4</NumberOfTestWorkers>
+    <NumberOfTestWorkers>4</NumberOfTestWorkers>  <!-- [[N03]] -->
   </NUnit>
 
   <Playwright>

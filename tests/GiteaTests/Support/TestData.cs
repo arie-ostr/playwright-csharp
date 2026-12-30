@@ -3,7 +3,7 @@ using System.Security.Cryptography;
 namespace GiteaTests.Support;
 
 /// <summary>A user created for a single test. <see cref="ToString"/> omits the password.</summary>
-public sealed record TestUser(string Username, string Password, string Email)
+public sealed record TestUser(string Username, string Password, string Email)  // [[N10]]
 {
     public override string ToString() => $"TestUser {{ Username = {Username} }}";
 }

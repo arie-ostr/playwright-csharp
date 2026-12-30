@@ -10,7 +10,7 @@ namespace GiteaTests.Tests.UiTests;
 public class IssueUiTests : UiTestBase
 {
     [Test]
-    public async Task Issue_created_via_API_can_be_closed_in_the_UI()
+    public async Task Issue_created_via_API_can_be_closed_in_the_UI()  // [[N24]]
     {
         var user = await Data.CreateUserAsync();
         var repo = await Data.CreateRepoAsync(user);

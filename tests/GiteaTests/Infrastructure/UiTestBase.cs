@@ -12,7 +12,7 @@ namespace GiteaTests.Infrastructure;
 /// an admin API client for arranging data, and a Playwright trace that is kept only when the test fails
 /// (<c>ARTIFACTS_DIR</c>; open with <c>./scripts/show-trace.sh</c>).
 /// </summary>
-public abstract class UiTestBase : PageTest
+public abstract class UiTestBase : PageTest  // [[N14]]
 {
     protected static TestSettings Settings => TestSettings.Current;
     protected GiteaApiClient AdminApi { get; private set; } = null!;
@@ -58,7 +58,7 @@ public abstract class UiTestBase : PageTest
         }
     }
 
-    private async Task SaveTraceIfFailedAsync()
+    private async Task SaveTraceIfFailedAsync()  // [[N15]]
     {
         var test = TestContext.CurrentContext;
         var failed = test.Result.Outcome.Status == TestStatus.Failed;

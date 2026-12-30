@@ -7,7 +7,7 @@ namespace GiteaTests.Tests.ApiTests;
 public class UserApiTests : ApiTestBase
 {
     [Test]
-    public async Task Admin_can_create_a_user_that_is_then_readable()
+    public async Task Admin_can_create_a_user_that_is_then_readable()  // [[N22]]
     {
         var created = await Data.CreateUserAsync();
 

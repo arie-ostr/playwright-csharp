@@ -7,7 +7,7 @@ public sealed class NavBar(IPage page)
 {
     // The user menu trigger is an avatar with no text or role. data-signed-in-username is a stable,
     // app-owned attribute that exists only for an authenticated session.
-    private ILocator UserMenu => page.Locator("[data-signed-in-username]");
+    private ILocator UserMenu => page.Locator("[data-signed-in-username]");  // [[N17]]
 
     /// <summary>The signed-in username, or null when signed out.</summary>
     public async Task<string?> GetSignedInUsernameAsync() =>

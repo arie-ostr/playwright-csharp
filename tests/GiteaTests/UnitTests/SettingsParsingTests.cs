@@ -5,7 +5,7 @@ namespace GiteaTests.UnitTests;
 /// <summary>Setting values survive being pasted between shells, editors and operating systems.</summary>
 [TestFixture]
 [Category("Unit")]
-public class SettingsParsingTests
+public class SettingsParsingTests  // [[N26]]
 {
     [TestCase("  http://h:3000  ", "http://h:3000")]
     [TestCase("\"http://h:3000\"", "http://h:3000")]

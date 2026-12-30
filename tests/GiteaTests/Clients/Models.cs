@@ -5,7 +5,7 @@ namespace GiteaTests.Clients;
 
 public sealed record VersionInfo(string Version);
 
-public sealed record User(long Id, string Login, string Email, bool IsAdmin, DateTimeOffset Created);
+public sealed record User(long Id, string Login, string Email, bool IsAdmin, DateTimeOffset Created);  // [[N09]]
 
 public sealed record CreateUserRequest(
     string Username,

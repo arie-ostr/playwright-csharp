@@ -7,7 +7,7 @@
 -->
 <RunSettings>
   <NUnit>
-    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>  <!-- [[N03]] -->
   </NUnit>
   <Playwright>
     <BrowserName>chromium</BrowserName>

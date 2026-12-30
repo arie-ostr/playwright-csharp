@@ -7,7 +7,7 @@ namespace GiteaTests.Config;
 /// Secrets skip <c>.env</c>: environment or <c>.env.local</c> only.
 /// All values pass through <see cref="SettingText.Clean"/>; GITEA_URL is validated.
 /// </summary>
-public sealed class TestSettings
+public sealed class TestSettings  // [[N04]]
 {
     private static readonly Lazy<TestSettings> Instance = new(Load);
 

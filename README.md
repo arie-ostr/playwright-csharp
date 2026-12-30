@@ -244,3 +244,5 @@ are required.
 - [docs/SELECTORS-AND-WAITS.md](docs/SELECTORS-AND-WAITS.md): locator strategy and synchronisation rules
 - [docs/GITEA.md](docs/GITEA.md): the system under test, its configuration and its quirks
 - [docs/TEST-FRAMEWORKS.md](docs/TEST-FRAMEWORKS.md): framework selection
+
+Comments such as `[[N04]]` are short reference tags that point to the maintainer's review notes, which are kept outside this repository. They do not affect the build.

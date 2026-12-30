@@ -19,7 +19,7 @@ public sealed class NewRepositoryPage : BasePage
 
     // Fomantic-UI checkbox: the label is a sibling without for="", so GetByLabel cannot resolve it.
     // Scope to the widget by its text, then select the checkbox by role.
-    private ILocator PrivateCheckbox => Page.Locator(".ui.checkbox")
+    private ILocator PrivateCheckbox => Page.Locator(".ui.checkbox")  // [[N19]]
         .Filter(new() { HasText = "Make repository private" })
         .GetByRole(AriaRole.Checkbox);
 

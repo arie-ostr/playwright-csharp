@@ -7,7 +7,7 @@ namespace GiteaTests.Tests.ApiTests;
 [Category("API")]
 public class RepositoryApiTests : ApiTestBase
 {
-    [TestCase(false, TestName = "Public repository round-trips through the API")]
+    [TestCase(false, TestName = "Public repository round-trips through the API")]  // [[N23]]
     [TestCase(true, TestName = "Private repository round-trips through the API")]
     public async Task Repository_round_trips(bool isPrivate)
     {

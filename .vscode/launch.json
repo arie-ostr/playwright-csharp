@@ -3,7 +3,7 @@
   // password come from GITEA_URL / GITEA_ADMIN_PASSWORD in your environment (see README).
   // Report: reports/latest/results.html. Traces of failed UI tests: reports/latest/artifacts/.
   // To stop on breakpoints inside a test, use the Testing panel: right-click a test > Debug Test.
-  "version": "0.2.0",
+  "version": "0.2.0",  // [[N32]]
   "configurations": [
     {
       "name": "Tests: all, visible Chrome",

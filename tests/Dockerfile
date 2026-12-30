@@ -20,6 +20,7 @@ WORKDIR /src
 # 1) Restore packages first, in their own layer: Docker re-uses it until the .csproj changes,
 #    so editing a test doesn't re-download anything (the same trick as copying pom.xml first).
 ENV NUGET_PACKAGES=/opt/nuget-packages
+# [[N29]]
 COPY GiteaTests/GiteaTests.csproj GiteaTests/
 RUN dotnet restore GiteaTests/GiteaTests.csproj
 

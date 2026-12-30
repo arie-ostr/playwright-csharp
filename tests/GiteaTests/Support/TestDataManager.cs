@@ -6,7 +6,7 @@ namespace GiteaTests.Support;
 /// Creates per-test data through the API and deletes it on dispose, regardless of test outcome.
 /// Purging a user removes their repositories and issues as well.
 /// </summary>
-public sealed class TestDataManager(GiteaApiClient adminApi) : IAsyncDisposable
+public sealed class TestDataManager(GiteaApiClient adminApi) : IAsyncDisposable  // [[N11]]
 {
     private readonly List<string> _createdUsers = [];
 

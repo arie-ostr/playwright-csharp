@@ -5,7 +5,7 @@ namespace GiteaTests.Config;
 /// Searches upward from the test binary directory. Follows Docker Compose's rules where they matter:
 /// <c>#</c> starts a comment line, and in an unquoted value <c> #</c> starts an inline comment.
 /// </summary>
-internal static class DotEnvFile
+internal static class DotEnvFile  // [[N06]]
 {
     /// <param name="fileName"><c>.env</c> (committed, non-secret) or <c>.env.local</c> (git-ignored, per machine).</param>
     public static IReadOnlyDictionary<string, string> FindAndRead(string fileName = ".env") =>

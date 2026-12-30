@@ -5,7 +5,7 @@ using Microsoft.Playwright.NUnit;
 namespace GiteaTests.Infrastructure;
 
 /// <summary>Base for API tests: no browser; provides an admin client and per-test data management.</summary>
-public abstract class ApiTestBase : PlaywrightTest
+public abstract class ApiTestBase : PlaywrightTest  // [[N13]]
 {
     protected static TestSettings Settings => TestSettings.Current;
 

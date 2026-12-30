@@ -18,7 +18,7 @@ fi
 _secret_generated=0
 _secret() {   # _secret NAME → export NAME, generating a value only if unset
   if [[ -z "${!1:-}" ]]; then
-    export "$1=$(openssl rand -hex 16)"
+    export "$1=$(openssl rand -hex 16)"  # [[N31]]
     _secret_generated=1
   else
     export "${1?}"

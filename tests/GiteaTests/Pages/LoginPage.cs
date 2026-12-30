@@ -24,7 +24,7 @@ public sealed class LoginPage : BasePage
     {
         await SubmitCredentialsAsync(username, password);
         // Wait for the login redirect to complete so an immediate navigation cannot abort it.
-        await Page.WaitForURLAsync(url => !url.Contains("/user/login"));
+        await Page.WaitForURLAsync(url => !url.Contains("/user/login"));  // [[N18]]
         return new DashboardPage(Page);
     }
 

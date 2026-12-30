@@ -5,7 +5,7 @@ namespace GiteaTests.Config;
 /// shells and machines: surrounding whitespace, CR from Windows line endings, zero-width characters
 /// and one pair of matching surrounding quotes are removed. Empty results count as unset.
 /// </summary>
-internal static class SettingText
+internal static class SettingText  // [[N05]]
 {
     private static readonly char[] Invisible = ['\u200B', '\u200C', '\u200D', '\u2060', '\uFEFF'];
 
